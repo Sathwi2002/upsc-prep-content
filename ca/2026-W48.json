@@ -1,0 +1,754 @@
+{
+ "week": "2026-W48",
+ "from": "21 Nov",
+ "to": "27 Nov 2026",
+ "headline": "COP31 deadlock, Nepal reset, US tariffs and Constitution Day",
+ "items": [
+  {
+   "id": "2026-W48-01",
+   "date": "21 Nov",
+   "title": "National HPV vaccination campaign crosses 1 crore doses",
+   "summary": "The Union Health Ministry said the national HPV vaccination campaign has given more than 1 crore doses to 14-year-old girls within nine months of its launch in February 2026. That is about 87% of the annual target of roughly 1.2 crore girls. The vaccine is a single free dose, given voluntarily with parental consent at government facilities, and doses are tracked on the U-WIN digital platform. Cervical cancer is the second most common cancer among Indian women, and HPV types 16 and 18 cause most cases.",
+   "relevance": "Ties into GS2 health (vaccination, women's health, digital public health) and Prelims S&T on vaccines. UPSC has asked about HPV and cervical cancer before, and about indigenous vaccine development.",
+   "subjects": [
+    "Social Justice",
+    "Science & Technology"
+   ],
+   "gs": "GS2 · Health",
+   "prelimsFacts": [
+    "Target group: 14-year-old girls; single dose, free, with parental consent",
+    "Over 1 crore doses given, about 87% of the ~1.2 crore annual target",
+    "Doses tracked on U-WIN, the digital platform used for Universal Immunisation Programme records",
+    "Cervavac: India's first indigenous quadrivalent HPV vaccine, made by Serum Institute of India with DBT–BIRAC support; DCGI approval in July 2022"
+   ],
+   "mainsAngle": "A single-dose, school-age HPV campaign is the cheapest route to eliminating cervical cancer, but it needs screening and awareness alongside it to work.",
+   "staticLink": "Universal Immunisation Programme; WHO cervical cancer elimination strategy (90-70-90); public health in GS2",
+   "source": "https://www.legacyias.com/pib-summaries-23-november-2026/"
+  },
+  {
+   "id": "2026-W48-02",
+   "date": "22 Nov",
+   "title": "COP31 at Antalya ends without a final cover decision",
+   "summary": "The 31st UN climate conference (COP31) in Antalya, Türkiye, was scheduled for 9–20 November but ran over and ended on 22 November without a final agreed cover decision (the draft 'Antalya Accords'). Talks broke down over stronger language on moving away from fossil fuels and over new, quantified climate-finance pledges. Türkiye held the COP Presidency, and Australia's Chris Bowen served as President of Negotiations. India worked through the BASIC and Like-Minded Developing Countries groupings and objected to unilateral climate-linked trade measures such as the EU's Carbon Border Adjustment Mechanism (CBAM). COP32 is due in Addis Ababa, Ethiopia, in 2027.",
+   "relevance": "Core GS3 environment and GS2 IR topic. Prelims regularly asks about UNFCCC bodies, COP venues, the Paris Agreement and climate-finance goals, and Mains asks about climate justice and CBDR.",
+   "subjects": [
+    "Environment",
+    "International Relations"
+   ],
+   "gs": "GS3 · Environment",
+   "prelimsFacts": [
+    "COP31 venue: Antalya, Türkiye; COP32: Addis Ababa, Ethiopia (2027)",
+    "No final cover decision was adopted; disputes over fossil-fuel transition language and climate finance",
+    "New Collective Quantified Goal (NCQG) agreed at COP29 (Baku): at least $300 billion a year by 2035",
+    "India negotiates through the G77/China, BASIC (Brazil, South Africa, India, China) and LMDC groupings",
+    "Article 9.1 of the Paris Agreement: developed countries shall provide financial resources to developing countries"
+   ],
+   "mainsAngle": "Repeated COP deadlocks over finance and trade-linked measures like CBAM put the principle of common but differentiated responsibilities to the test.",
+   "staticLink": "UNFCCC, Kyoto Protocol, Paris Agreement (NDCs, Article 6, Article 9); Shankar IAS Environment – climate change chapter",
+   "source": "https://www.deccanherald.com/environment/cop31-ends-without-climate-pact-bhupender-yadav-says-india-engaged-till-the-end-4227912"
+  },
+  {
+   "id": "2026-W48-03",
+   "date": "23 Nov",
+   "title": "Nepal PM Balendra Shah's state visit: joint vision, eight MoUs, IIT campus",
+   "summary": "Nepal's Prime Minister Balendra Shah made a state visit to India on 22–23 November 2026, his first since taking office. The two sides adopted a joint vision titled 'Viksit Bharat and Samunnat Nepal' and signed eight MoUs. These cover police and forensic training, civil-service capacity building, health, traditional medicine, urban development, and livestock and fisheries. India said it will set up an offshore IIT campus in Nepal, and the two sides noted progress on joint ventures for the Inaruwa–New Purnea and Dododhara–Bareilly cross-border transmission lines. Reports also cite about ₹15,000 crore of Indian development assistance and a reaffirmed commitment to update the 1950 Treaty of Peace and Friendship by mutual consent.",
+   "relevance": "Neighbourhood First and India–Nepal ties are recurring GS2 IR themes, including the 1950 Treaty, the Kalapani–Lipulekh dispute, hydropower and China's influence.",
+   "subjects": [
+    "International Relations"
+   ],
+   "gs": "GS2 · International Relations",
+   "prelimsFacts": [
+    "Joint vision: 'Viksit Bharat and Samunnat Nepal'",
+    "Eight MoUs, including between National Forensic Sciences University and Nepal Police, and Rashtriya Raksha University and Nepal's National Police Academy",
+    "India to set up an offshore IIT campus in Nepal",
+    "Cross-border transmission lines: Inaruwa–New Purnea and Dododhara–Bareilly",
+    "India–Nepal Treaty of Peace and Friendship: 1950; open border of about 1,751 km"
+   ],
+   "mainsAngle": "Energy trade, connectivity and education offer a way to rebuild trust with Nepal while sensitive issues like the 1950 Treaty and the boundary remain open.",
+   "staticLink": "India and its neighbourhood – Nepal (1950 Treaty, Mahakali Treaty 1996, Kalapani dispute); Pavneet Singh / Rajiv Sikri IR chapters",
+   "source": "https://mofa.gov.np/content/1935/joint-press-release-on-the-state-visit/"
+  },
+  {
+   "id": "2026-W48-04",
+   "date": "23 Nov",
+   "title": "India–Bangladesh Ganga Water Treaty Joint Committee meets as treaty nears expiry",
+   "summary": "A Jal Shakti Ministry delegation attended the 91st meeting of the India–Bangladesh Joint Committee on the Ganga waters in Dhaka on 21–23 November. Indian government sources said renewal of the treaty was not on the official agenda. The 1996 Ganga Water Treaty was signed on 12 December 1996 by H.D. Deve Gowda and Sheikh Hasina for 30 years, so it expires on 12 December 2026. It governs how lean-season flows at Farakka barrage are shared. Bangladesh is seeking a renewed treaty with a 'guarantee clause' like the one in the 1977 agreement.",
+   "relevance": "Transboundary rivers and India–Bangladesh ties are favourite GS2 IR and GS1 geography themes. The treaty's lean-season formula and Farakka are classic Prelims material.",
+   "subjects": [
+    "International Relations",
+    "Geography"
+   ],
+   "gs": "GS2 · International Relations",
+   "prelimsFacts": [
+    "Ganga Water Treaty signed 12 December 1996 for 30 years; expires 12 December 2026",
+    "Sharing is measured at Farakka barrage (Murshidabad, West Bengal) during the lean season, 1 January to 31 May",
+    "If flow is 70,000 cusecs or less, the two countries share it equally (50:50)",
+    "If flow falls below 50,000 cusecs in any 10-day period, the two sides must consult immediately",
+    "91st Joint Committee meeting: Dhaka, 21–23 November 2026"
+   ],
+   "mainsAngle": "Renewing the Ganga treaty needs a balance between Bangladesh's demand for guaranteed flows and India's upstream needs, with states such as West Bengal and Bihar also involved.",
+   "staticLink": "India–Bangladesh relations; Ganga river system and Farakka barrage (GS1 geography); Teesta dispute",
+   "source": "https://theprint.in/diplomacy/exclusive-clock-ticking-on-ganga-water-treaty-indian-delegation-heads-to-dhaka-but-renewal-not-on-agenda/3101531/"
+  },
+  {
+   "id": "2026-W48-05",
+   "date": "23 Nov",
+   "title": "ICMR's SAMPADA survey reports lower anaemia prevalence",
+   "summary": "ICMR, through its National Institute of Nutrition (ICMR-NIN), released findings of the SAMPADA survey (2023–25). The survey used venous blood samples to measure anaemia across 183 districts in 35 States and UTs, covering about 81,000 households. It found anaemia among children aged 12–59 months at about 42%, against 67.1% in NFHS-5, though the methods differ. About 56% of women of reproductive age and 46% of adolescent girls were anaemic, and iron deficiency explained about half the cases among women, girls and children. The government is using this survey for anaemia data because NFHS-6 did not measure haemoglobin.",
+   "relevance": "GS2 health and nutrition, and GS3 human development. UPSC has asked about Anaemia Mukt Bharat, NFHS indicators and malnutrition, and the gap between survey methods is a useful Mains point.",
+   "subjects": [
+    "Social Justice"
+   ],
+   "gs": "GS2 · Health & Nutrition",
+   "prelimsFacts": [
+    "Conducted by ICMR–National Institute of Nutrition (Hyderabad) under the Department of Health Research",
+    "Coverage: 183 districts, 35 States/UTs, about 81,000 households; venous blood samples used",
+    "Anaemia in children 12–59 months: about 42% (NFHS-5: 67.1%)",
+    "Women of reproductive age about 56%; adolescent girls about 46%",
+    "Linked programme: Anaemia Mukt Bharat (6x6x6 strategy)"
+   ],
+   "mainsAngle": "How anaemia is measured (capillary vs venous blood) shapes policy, so India needs to standardise its nutrition data.",
+   "staticLink": "Malnutrition and anaemia: POSHAN Abhiyaan, Anaemia Mukt Bharat, NFHS series",
+   "source": "https://www.insightsonindia.com/2026/11/24/upsc-current-affairs-24-november-2026/"
+  },
+  {
+   "id": "2026-W48-06",
+   "date": "23 Nov",
+   "title": "Indian astronomers identify ancient 'stellar fossil' HE 1153−0518",
+   "summary": "Astronomers from the Indian Institute of Astrophysics (IIA), Bengaluru, and Dakshin Kamrup College, Assam, studied the star HE 1153−0518 using high-resolution spectra from the Subaru Telescope in Hawaii. It is a carbon-enhanced metal-poor star with no excess of heavy neutron-capture elements (a 'CEMP-no' star), estimated to have formed more than 13 billion years ago. It contains about one-thousandth of the Sun's iron but is rich in carbon and sodium. Stars like this preserve the chemistry of the earliest generations of stars.",
+   "relevance": "Prelims S&T often asks about Indian research institutions, telescopes and basic astrophysics, such as star formation and metallicity.",
+   "subjects": [
+    "Science & Technology"
+   ],
+   "gs": "Prelims · Science & Technology",
+   "prelimsFacts": [
+    "Star: HE 1153−0518, a CEMP-no (carbon-enhanced metal-poor) star",
+    "Estimated age: over 13 billion years",
+    "Iron content about one-thousandth that of the Sun",
+    "Data from the Subaru Telescope (Hawaii); study led by IIA Bengaluru, an autonomous institute under DST"
+   ],
+   "mainsAngle": "Indian astronomy can grow by combining domestic institutions with international telescope access.",
+   "staticLink": "Life cycle of stars; Indian astronomy facilities (IIA, ARIES, Astrosat)",
+   "source": "https://www.insightsonindia.com/2026/11/24/upsc-current-affairs-24-november-2026/"
+  },
+  {
+   "id": "2026-W48-07",
+   "date": "23 Nov",
+   "title": "GRSE delivers ASW shallow water craft 'Ashank' to the Navy",
+   "summary": "Garden Reach Shipbuilders & Engineers (GRSE), Kolkata, delivered 'Ashank' (Yard 3036), an anti-submarine warfare shallow water craft (ASW SWC), to the Indian Navy at Visakhapatnam on 23 November 2026. It is the sixth of eight Arnala-class craft GRSE is building. The 16-ship programme, contracted in April 2019, is split equally between GRSE (Arnala class) and Cochin Shipyard (Mahe class). The craft are replacing the Navy's ageing Abhay-class corvettes and will be used for coastal anti-submarine work, surveillance and mine-laying.",
+   "relevance": "Indigenous defence shipbuilding and coastal security under Atmanirbhar Bharat. Prelims asks about warship classes and shipyards; GS3 asks about indigenisation and maritime security.",
+   "subjects": [
+    "Internal Security"
+   ],
+   "gs": "GS3 · Security",
+   "prelimsFacts": [
+    "Ashank: anti-submarine warfare shallow water craft, Arnala class, built by GRSE Kolkata",
+    "Programme: 16 ASW SWCs, 8 by GRSE (Arnala class) and 8 by Cochin Shipyard (Mahe class); contracts signed April 2019",
+    "Replaces the Abhay-class corvettes",
+    "Delivered at Visakhapatnam (Eastern Naval Command)"
+   ],
+   "mainsAngle": "Building shallow-water anti-submarine craft at home addresses India's coastal security gaps and reduces dependence on imports.",
+   "staticLink": "Defence indigenisation (DAP 2020, positive indigenisation lists); maritime security and the Indian Ocean Region",
+   "source": "https://www.legacyias.com/pib-summaries-24-november-2026/"
+  },
+  {
+   "id": "2026-W48-08",
+   "date": "24 Nov",
+   "title": "5th India International Space Conclave: space economy road map",
+   "summary": "The Indian Space Association (ISpA) held the 5th India International Space Conclave in New Delhi on 23–24 November 2026. The government said India's space economy is about USD 9 billion and is expected to reach USD 40–45 billion in under a decade, with the number of space firms rising into the hundreds. A report titled 'Space Economy 2036: The India Blueprint' was released. The sector was opened to private players in 2020, followed by IN-SPACe, the Indian Space Policy 2023 and liberalised FDI rules in 2024.",
+   "relevance": "GS3 S&T and economy, on space-sector reforms and private participation. UPSC has asked about IN-SPACe, NSIL and space policy.",
+   "subjects": [
+    "Science & Technology",
+    "Economy & Agriculture"
+   ],
+   "gs": "GS3 · Science & Technology",
+   "prelimsFacts": [
+    "Organiser: Indian Space Association (ISpA), set up in October 2021",
+    "IN-SPACe (2020, headquartered in Ahmedabad) authorises and promotes non-government space activity",
+    "FDI (Feb 2024): up to 74% automatic route for satellite manufacturing and operations; 49% for launch vehicles and spaceports; 100% for components",
+    "NSIL (2019) is ISRO's commercial arm; Indian Space Policy released April 2023"
+   ],
+   "mainsAngle": "India has a policy for the space sector but no space activities law, and that gap holds back private investment.",
+   "staticLink": "Indian space programme: ISRO, NSIL, IN-SPACe, Space Policy 2023; Outer Space Treaty",
+   "source": "https://www.legacyias.com/pib-summaries-25-november-2026/"
+  },
+  {
+   "id": "2026-W48-09",
+   "date": "24 Nov",
+   "title": "Lachit Diwas: tribute to Ahom general Lachit Borphukan",
+   "summary": "The Prime Minister paid tribute to Lachit Borphukan on Lachit Diwas, which is observed on 24 November, his birth anniversary. Lachit Borphukan was a commander of the Ahom kingdom. He is remembered for leading the Ahom forces to victory over the Mughal army in the naval Battle of Saraighat on the Brahmaputra near Guwahati in 1671. Lachit Diwas is officially celebrated in Assam.",
+   "relevance": "GS1 medieval and regional history. UPSC has asked about the Ahoms and North-East history, and Saraighat is a standard Prelims fact.",
+   "subjects": [
+    "History"
+   ],
+   "gs": "Prelims · History",
+   "prelimsFacts": [
+    "Lachit Borphukan: general of the Ahom kingdom (Assam)",
+    "Battle of Saraighat (1671), fought on the Brahmaputra near Guwahati, against Mughal forces led by Raja Ram Singh",
+    "Lachit Diwas: 24 November, his birth anniversary",
+    "The NDA's best passing-out cadet receives the Lachit Borphukan Gold Medal"
+   ],
+   "mainsAngle": "Regional military heroes like Lachit Borphukan show that North-East history should be part of the national story.",
+   "staticLink": "Ahom kingdom and Mughal expansion in the North-East (Satish Chandra, Medieval India)",
+   "source": "https://www.nextias.com/ca/headlines-of-the-day/25-11-2026/89490"
+  },
+  {
+   "id": "2026-W48-10",
+   "date": "24 Nov",
+   "title": "President attends Bali Jatra in Cuttack; Boita Bandana marks Kartik Purnima",
+   "summary": "President Droupadi Murmu attended Bali Jatra 2026 in Cuttack, Odisha. Bali Jatra ('voyage to Bali') begins on Kartik Purnima on the banks of the Mahanadi. It commemorates the voyages of ancient Kalinga sea traders (sadhabas) to Bali, Java, Sumatra and Sri Lanka. On the same dawn, people across Odisha observe Boita Bandana, floating miniature boats made of banana stems, paper or leaves. The 2026 edition included Indonesian cultural troupes, linking the festival to India–Indonesia ties under the Act East policy.",
+   "relevance": "GS1 art and culture and Prelims, on festivals and ancient maritime trade with South-East Asia. It also has a GS2 link to Act East cultural diplomacy.",
+   "subjects": [
+    "History"
+   ],
+   "gs": "Prelims · Art & Culture",
+   "prelimsFacts": [
+    "Bali Jatra: held at Cuttack on the Mahanadi, starting on Kartik Purnima",
+    "Commemorates Kalinga's maritime trade with Bali, Java, Sumatra and Sri Lanka",
+    "Boita Bandana: floating of miniature boats ('boita' means ship) at dawn on Kartik Purnima",
+    "Ancient Kalinga ports include Tamralipti, Palur and Manikpatna"
+   ],
+   "mainsAngle": "Odisha's maritime heritage can serve as soft power in India's Act East policy.",
+   "staticLink": "Ancient India's maritime trade with South-East Asia; Kalinga; Indian festivals (Nitin Singhania, Art & Culture)",
+   "source": "https://www.insightsonindia.com/2026/11/25/upsc-current-affairs-25-november-2026/"
+  },
+  {
+   "id": "2026-W48-11",
+   "date": "24 Nov",
+   "title": "MHA backgrounder: 'Naxal-Free India' and the consolidation phase",
+   "summary": "The government published a backgrounder (PIB, Ministry of Home Affairs) setting out how it dealt with Left-Wing Extremism. It said 31 March 2026 was the deadline set in August 2024 to end LWE, and that the focus has now moved to consolidating gains. The movement began at Naxalbari, Darjeeling district, West Bengal, in May 1967. CPI (Maoist) was formed on 21 September 2004 by merging the People's War Group and the Maoist Communist Centre of India, and it was banned under the UAPA in 2009. The backgrounder credits a combined approach of security operations, development and rights-based measures such as PESA and the Forest Rights Act.",
+   "relevance": "GS3 internal security asks directly about LWE: its causes, the government's strategy, and the link between development and extremism.",
+   "subjects": [
+    "Internal Security"
+   ],
+   "gs": "GS3 · Internal Security",
+   "prelimsFacts": [
+    "Naxalbari uprising: May 1967, Darjeeling district, West Bengal (Charu Majumdar, Kanu Sanyal)",
+    "CPI (Maoist) formed 21 September 2004 by merging the PWG and MCCI; banned under the UAPA, 1967, in 2009",
+    "Police and public order: Entries 1 and 2 of the State List; Article 355 sets out the Union's duty to protect States",
+    "Related laws: PESA Act, 1996 and Forest Rights Act, 2006"
+   ],
+   "mainsAngle": "Ending LWE for good will take governance and rights delivery in tribal areas, not just security operations.",
+   "staticLink": "Left-Wing Extremism (Ashok Kumar, Internal Security); Fifth Schedule; PESA; SAMADHAN strategy",
+   "source": "https://www.legacyias.com/pib-summaries-25-november-2026/"
+  },
+  {
+   "id": "2026-W48-12",
+   "date": "25 Nov",
+   "title": "Cabinet approves ₹11,000 crore scheme for construction and infrastructure equipment manufacturing",
+   "summary": "The Union Cabinet approved an ₹11,000 crore scheme to build a domestic manufacturing base for construction and infrastructure equipment (CIE). It runs from FY 2026–27 to 2033–34 and is administered by the Ministry of Heavy Industries; it was first announced in the Union Budget 2026–27. After a two-year gestation period, manufacturers and component makers get graded sales-linked incentives of 13% falling to 8% on incremental sales, over a five-year window. The target products include tunnel boring machines, ship-to-shore cranes, hydraulic excavators and off-highway trucks. The scheme also provides up to ₹375 crore in viability gap funding for a CIE testing and certification facility.",
+   "relevance": "GS3 industrial policy, PLI-type incentives and import substitution in capital goods. UPSC asks about manufacturing competitiveness and Make in India.",
+   "subjects": [
+    "Economy & Agriculture"
+   ],
+   "gs": "GS3 · Economy",
+   "prelimsFacts": [
+    "Outlay ₹11,000 crore; period FY 2026–27 to 2033–34; nodal ministry: Heavy Industries",
+    "Sales-linked incentive of 13% falling to 8% on incremental sales value",
+    "Target products: tunnel boring machines, ship-to-shore cranes, hydraulic excavators, off-highway trucks",
+    "Up to ₹375 crore viability gap funding for a testing and certification facility"
+   ],
+   "mainsAngle": "Incentives for capital goods can deepen manufacturing, but only if they support component ecosystems and not just final assembly.",
+   "staticLink": "Industrial policy: PLI schemes, Make in India, capital goods sector (Ramesh Singh, Indian Economy – Industry chapter)",
+   "source": "https://www.insightsonindia.com/2026/11/26/upsc-current-affairs-26-november-2026/"
+  },
+  {
+   "id": "2026-W48-13",
+   "date": "25 Nov",
+   "title": "Cabinet continues postal Estates Management and Postal Operations schemes",
+   "summary": "The Union Cabinet approved continuing two Department of Posts schemes for FY 2026–27 to 2030–31, in line with the 16th Finance Commission cycle. The Estates Management Scheme (₹1,491 crore, fully centrally funded) covers new post office buildings, uniform branding, renovation of postal colonies, conservation of heritage buildings, and green and accessible infrastructure. The Postal Operations Scheme (₹1,141 crore, a Central Sector scheme) funds mail and parcel network optimisation, rural business and access, marketing, philately and international mail. Together they aim to upgrade India's network of about 1.65 lakh post offices.",
+   "relevance": "GS2 governance and service delivery; the postal network carries financial inclusion (IPPB), DBT and e-commerce logistics. It is also a good example of the difference between Central Sector and Centrally Sponsored schemes.",
+   "subjects": [
+    "Governance"
+   ],
+   "gs": "GS2 · Governance",
+   "prelimsFacts": [
+    "Estates Management Scheme: ₹1,491 crore, FY 2026–27 to 2030–31, 100% central funding",
+    "Postal Operations Scheme: ₹1,141 crore, a Central Sector scheme",
+    "Department of Posts is under the Ministry of Communications",
+    "India has about 1.65 lakh post offices, most of them rural"
+   ],
+   "mainsAngle": "The postal network can become rural India's last-mile platform for logistics, finance and government services.",
+   "staticLink": "Financial inclusion (IPPB, PMJDY); Central Sector vs Centrally Sponsored Schemes; Finance Commission cycles",
+   "source": "https://www.insightsonindia.com/2026/11/26/upsc-current-affairs-26-november-2026/"
+  },
+  {
+   "id": "2026-W48-14",
+   "date": "25 Nov",
+   "title": "India–Nepal Exercise Surya Kiran XX begins at Saljhandi",
+   "summary": "The 20th edition of Surya Kiran, the joint military exercise between India and Nepal, began at the Nepal Army Battle School in Saljhandi, Nepal, and runs from 25 November to 8 December 2026. The battalion-level exercise, which started in 2011, is hosted by the two countries in turn; the 19th edition was held at Pithoragarh, Uttarakhand, in 2025. This edition focuses on counter-insurgency and counter-terrorism operations under a UN peacekeeping framework, along with heliborne operations and humanitarian assistance and disaster relief (HADR). It came days after the Nepal PM's state visit.",
+   "relevance": "Prelims asks often about joint exercises and their partner countries, and GS2/GS3 about defence diplomacy with neighbours.",
+   "subjects": [
+    "Internal Security",
+    "International Relations"
+   ],
+   "gs": "Prelims · Defence",
+   "prelimsFacts": [
+    "Surya Kiran: India–Nepal joint army exercise, started 2011",
+    "20th edition at Saljhandi (Rupandehi), Nepal, 25 November–8 December 2026",
+    "Hosting alternates; the 19th edition was at Pithoragarh, Uttarakhand (2025)",
+    "Focus areas: counter-terrorism under a UN mandate, jungle and mountain operations, HADR"
+   ],
+   "mainsAngle": "Army-to-army ties, including the Gorkha connection, help keep India–Nepal relations steady during political ups and downs.",
+   "staticLink": "List of India's bilateral military exercises; India–Nepal defence ties (Gorkha regiments)",
+   "source": "https://www.insightsonindia.com/2026/11/26/upsc-current-affairs-26-november-2026/"
+  },
+  {
+   "id": "2026-W48-15",
+   "date": "25 Nov",
+   "title": "US proposes 25% Section 301 tariff on India over 'excess capacity'",
+   "summary": "The US Trade Representative (USTR) proposed a 25% tariff on Indian goods. This follows Section 301 investigations into 'structural excess manufacturing capacity', which USTR began against 16 economies in March 2026. India's proposed rate is among the highest, and it would drop to 17% if India concludes a reciprocal trade agreement with the US. Written comments are due by 5 January 2027, with public hearings after that. USTR has named sectors including pharmaceuticals, steel, solar modules and ICT products.",
+   "relevance": "GS2 IR (India–US ties, trade negotiations) and GS3 economy (exports, WTO rules versus unilateral tariffs). Mains often asks about protectionism and India's trade strategy.",
+   "subjects": [
+    "International Relations",
+    "Economy & Agriculture"
+   ],
+   "gs": "GS2 · International Relations",
+   "prelimsFacts": [
+    "Section 301 of the US Trade Act of 1974 lets USTR act against foreign practices it considers unfair",
+    "Section 232 of the Trade Expansion Act of 1962 is the separate national-security route used for steel and aluminium tariffs",
+    "Proposed rate for India: 25%, falling to 17% with a reciprocal trade deal",
+    "Excess-capacity investigations covered 16 economies and were launched in March 2026"
+   ],
+   "mainsAngle": "With unilateral US tariffs and WTO dispute settlement weakened, India has to decide how far to go on bilateral deals while keeping its policy space.",
+   "staticLink": "WTO (MFN, dispute settlement, Appellate Body crisis); India's FTAs; balance of trade (Ramesh Singh – External Sector)",
+   "source": "https://www.insightsonindia.com/2026/11/26/upsc-current-affairs-26-november-2026/"
+  },
+  {
+   "id": "2026-W48-16",
+   "date": "25 Nov",
+   "title": "Excavation at Sheshnag Lake on the Amarnath route stirs controversy",
+   "summary": "A viral video showed excavators digging along Sheshnag Lake in Jammu and Kashmir, raising concerns about this fragile high-altitude ecosystem. Sheshnag is a glacial lake in Anantnag district, at about 3,590 m, on the Pahalgam route of the Amarnath Yatra. It is an oligotrophic (nutrient-poor) lake that drains via the Sheshnag stream into the Lidder river, a tributary of the Jhelum. The lake is among the high-altitude lakes in J&K monitored for glacial lake outburst flood (GLOF) risk.",
+   "relevance": "Places in news (Prelims), plus GS3 environment and disaster management on Himalayan fragility, GLOFs and pilgrimage infrastructure. UPSC has asked about the Lidder and Kashmir lakes.",
+   "subjects": [
+    "Geography",
+    "Environment"
+   ],
+   "gs": "Prelims · Geography",
+   "prelimsFacts": [
+    "Sheshnag Lake: Anantnag district, J&K, at about 3,590 m, on the Pahalgam–Amarnath route",
+    "Glacial, oligotrophic lake",
+    "Drains into the Lidder river, a tributary of the Jhelum",
+    "Monitored for GLOF risk"
+   ],
+   "mainsAngle": "Pilgrimage infrastructure in the high Himalaya needs to be planned with carrying capacity and GLOF risk in mind.",
+   "staticLink": "Himalayan lakes and glaciers; GLOF and NDMA guidelines; Jhelum river system",
+   "source": "https://www.insightsonindia.com/2026/11/26/upsc-current-affairs-26-november-2026/"
+  },
+  {
+   "id": "2026-W48-17",
+   "date": "26 Nov",
+   "title": "Constitution Day (Samvidhan Divas) and India's first museum on Chief Justices",
+   "summary": "India observed Constitution Day on 26 November 2026, the 77th anniversary of the Constituent Assembly adopting the Constitution on 26 November 1949. The Constitution came into force on 26 January 1950, and 26 November has been observed as Constitution Day since 2015. Updated editions of the Constitution in all 22 Eighth Schedule languages were highlighted during the observances. On the eve of Constitution Day, ten former Chief Justices of India inaugurated India's first museum on the Chief Justices of India, titled 'Guardians of the Republic', at O.P. Jindal Global University, Sonipat, Haryana.",
+   "relevance": "Core GS2 polity: the making of the Constitution, the Constituent Assembly and amendments. PYQs regularly ask about Constituent Assembly facts and the Eighth Schedule.",
+   "subjects": [
+    "Polity"
+   ],
+   "gs": "GS2 · Polity",
+   "prelimsFacts": [
+    "Constitution adopted 26 November 1949; came into force 26 January 1950",
+    "Constitution Day declared in 2015, the 125th birth anniversary year of B.R. Ambedkar",
+    "Constituent Assembly President: Dr Rajendra Prasad; Drafting Committee Chairman: Dr B.R. Ambedkar",
+    "Eighth Schedule lists 22 languages"
+   ],
+   "mainsAngle": "Granville Austin called the Constitution 'first and foremost a social document', and its role in social transformation is still being tested.",
+   "staticLink": "Laxmikanth – Making of the Constitution, Salient Features, Eighth Schedule",
+   "source": "https://www.insightsonindia.com/2026/11/27/upsc-current-affairs-27-november-2026/"
+  },
+  {
+   "id": "2026-W48-18",
+   "date": "26 Nov",
+   "title": "National Milk Day: India's dairy sector profile",
+   "summary": "National Milk Day is marked on 26 November, the birth anniversary of Dr Verghese Kurien, known as the 'Father of the White Revolution'. For the occasion, the government released an updated profile of the dairy sector. India produced 247.87 million tonnes of milk in 2024–25, about a quarter of world output, and per-capita availability rose to 485 g a day. Uttar Pradesh, Rajasthan, Madhya Pradesh, Gujarat and Maharashtra are the top five producing states, and women make up nearly 70% of the dairy workforce.",
+   "relevance": "GS3 agriculture and allied sectors, cooperatives and livestock economy. Prelims asks about Operation Flood, NDDB and the Anand pattern.",
+   "subjects": [
+    "Economy & Agriculture"
+   ],
+   "gs": "GS3 · Agriculture",
+   "prelimsFacts": [
+    "Milk production 2024–25: 247.87 million tonnes; per-capita availability 485 g/day",
+    "Top state: Uttar Pradesh, followed by Rajasthan, Madhya Pradesh, Gujarat and Maharashtra",
+    "NDDB set up at Anand in 1965; made a statutory body under the NDDB Act, 1987",
+    "Operation Flood ran from 1970 to 1996; India became the world's largest milk producer in 1998",
+    "National Milk Day (26 November) is different from FAO's World Milk Day (1 June)"
+   ],
+   "mainsAngle": "The dairy cooperative model can guide farmer producer organisations, but it has to deal with low productivity and climate stress on livestock.",
+   "staticLink": "Animal husbandry and cooperatives (Rashtriya Gokul Mission, Anand pattern); White Revolution",
+   "source": "https://www.legacyias.com/pib-summaries-26-november-2026/"
+  },
+  {
+   "id": "2026-W48-19",
+   "date": "27 Nov",
+   "title": "Rising fiscal cost of unconditional cash transfers to women",
+   "summary": "Analysis published on 27 November, drawing on PRS Legislative Research data, highlighted how fast state cash-transfer schemes for women are growing. Twelve states have budgeted about ₹1.68 lakh crore in 2025–26 for unconditional cash transfers to women, and such spending has risen from under 0.2% to about 0.5% of GDP in two years. RBI data cited in the analysis show state subsidy spending rising from ₹1.87 lakh crore in 2018–19 to ₹4.26 lakh crore in 2025–26. Suggestions include assessing schemes before launch, adding sunset clauses and protecting capital spending.",
+   "relevance": "Both GS2 (welfare design, women's empowerment) and GS3 (state finances, the 'freebies' debate). The freebies-versus-welfare question is a recurring Mains theme.",
+   "subjects": [
+    "Economy & Agriculture",
+    "Social Justice"
+   ],
+   "gs": "GS3 · Economy",
+   "prelimsFacts": [
+    "12 states budgeted about ₹1.68 lakh crore for unconditional cash transfers to women in 2025–26 (PRS)",
+    "State subsidy spending: ₹1.87 lakh crore (2018–19) to ₹4.26 lakh crore (2025–26), per RBI data",
+    "JAM trinity (Jan Dhan–Aadhaar–Mobile) is what makes DBT possible",
+    "FRBM-type limits for states are set in their own Fiscal Responsibility Acts"
+   ],
+   "mainsAngle": "Cash transfers to women can empower them, but at this scale they strain state finances and can crowd out capital and social-sector spending.",
+   "staticLink": "Fiscal policy and state finances (FRBM, RBI State Finances report); DBT; the 'freebies' debate",
+   "source": "https://www.insightsonindia.com/2026/11/27/upsc-current-affairs-27-november-2026/"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "2026-W48-Q1",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 1,
+   "q": "With reference to the national HPV vaccination campaign, consider the following statements:\n1. The campaign targets 14-year-old girls with a single dose of the vaccine.\n2. Cervavac is India's first indigenous quadrivalent HPV vaccine.\n3. Vaccination records under the campaign are maintained on the CoWIN platform.\nWhich of the statements given above are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 0,
+   "answerSource": "ai",
+   "subject": "Science & Technology",
+   "topic": "HPV vaccination",
+   "source": "Current affairs",
+   "type": "statement-based",
+   "explanation": "The campaign gives a single free dose to 14-year-old girls, and Cervavac (Serum Institute, with DBT–BIRAC support) is the indigenous quadrivalent vaccine. Records are kept on U-WIN, not CoWIN, so statement 3 is wrong."
+  },
+  {
+   "id": "2026-W48-Q2",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 2,
+   "q": "COP31 of the UNFCCC, which ended in November 2026 without a final cover decision, was held in which city?",
+   "options": [
+    "Belém",
+    "Antalya",
+    "Addis Ababa",
+    "Baku"
+   ],
+   "answer": 1,
+   "answerSource": "ai",
+   "subject": "Environment",
+   "topic": "COP31",
+   "source": "Current affairs",
+   "type": "direct",
+   "explanation": "COP31 was held in Antalya, Türkiye. Belém hosted COP30, Baku hosted COP29, and Addis Ababa will host COP32 in 2027."
+  },
+  {
+   "id": "2026-W48-Q3",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 3,
+   "q": "Consider the following statements about the Ganga Water Treaty between India and Bangladesh:\n1. It was signed in 1996 for a period of 30 years.\n2. Water sharing under it is measured at the Farakka barrage during the lean season (January–May).\n3. It guarantees Bangladesh a minimum flow of 50,000 cusecs at all times.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": 1,
+   "answerSource": "ai",
+   "subject": "International Relations",
+   "topic": "Ganga Water Treaty",
+   "source": "Current affairs",
+   "type": "how-many",
+   "explanation": "Statements 1 and 2 are correct: the treaty was signed on 12 December 1996 for 30 years and covers lean-season sharing at Farakka from 1 January to 31 May. Statement 3 is wrong: the treaty has no guarantee clause, and if flows fall below 50,000 cusecs the two sides must hold emergency consultations."
+  },
+  {
+   "id": "2026-W48-Q4",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 4,
+   "q": "Consider the following pairs (Exercise : Partner country):\n1. Surya Kiran : Nepal\n2. Mitra Shakti : Sri Lanka\n3. Nomadic Elephant : Mongolia\nHow many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": 2,
+   "answerSource": "ai",
+   "subject": "Internal Security",
+   "topic": "Joint military exercises",
+   "source": "Current affairs",
+   "type": "pairs",
+   "explanation": "All three pairs are correct. Surya Kiran is with Nepal (the 20th edition began at Saljhandi on 25 November 2026), Mitra Shakti is with Sri Lanka, and Nomadic Elephant is with Mongolia."
+  },
+  {
+   "id": "2026-W48-Q5",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 5,
+   "q": "'Ashank', delivered to the Indian Navy in November 2026, is best described as:",
+   "options": [
+    "A nuclear-powered attack submarine built at Visakhapatnam",
+    "An anti-submarine warfare shallow water craft built by GRSE",
+    "A diving support vessel built by Hindustan Shipyard",
+    "A next-generation missile vessel built by Cochin Shipyard"
+   ],
+   "answer": 1,
+   "answerSource": "ai",
+   "subject": "Internal Security",
+   "topic": "Naval indigenisation",
+   "source": "Current affairs",
+   "type": "direct",
+   "explanation": "Ashank is the sixth Arnala-class anti-submarine warfare shallow water craft built by GRSE, Kolkata. It was delivered at Visakhapatnam on 23 November 2026."
+  },
+  {
+   "id": "2026-W48-Q6",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 6,
+   "q": "With reference to India's space sector, consider the following statements:\n1. IN-SPACe is headquartered in Ahmedabad and authorises non-government space activities.\n2. Under the 2024 FDI policy, up to 100% FDI is allowed under the automatic route for launch vehicles.\n3. NewSpace India Limited (NSIL) is the commercial arm of ISRO.\nWhich of the statements given above are correct?",
+   "options": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 1,
+   "answerSource": "ai",
+   "subject": "Science & Technology",
+   "topic": "Space sector reforms",
+   "source": "Current affairs",
+   "type": "statement-based",
+   "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: for launch vehicles and spaceports, the automatic route covers up to 49% FDI. 74% applies to satellite manufacturing and operations, and 100% to components and sub-systems."
+  },
+  {
+   "id": "2026-W48-Q7",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 7,
+   "q": "The Battle of Saraighat (1671), recalled on Lachit Diwas, was fought between:",
+   "options": [
+    "The Ahoms and the Mughals on the Brahmaputra",
+    "The Marathas and the Mughals at Surat",
+    "The Ahoms and the Burmese near Sivasagar",
+    "The Mughals and the Portuguese at Hooghly"
+   ],
+   "answer": 0,
+   "answerSource": "ai",
+   "subject": "History",
+   "topic": "Ahom kingdom",
+   "source": "Current affairs",
+   "type": "direct",
+   "explanation": "Lachit Borphukan led the Ahom forces to victory over the Mughal army under Raja Ram Singh in the naval Battle of Saraighat, fought on the Brahmaputra near Guwahati in 1671."
+  },
+  {
+   "id": "2026-W48-Q8",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 8,
+   "q": "'Bali Jatra' and 'Boita Bandana', seen in the news recently, are associated with:",
+   "options": [
+    "Harvest festivals of the Konkan coast",
+    "Odisha's ancient maritime trade with South-East Asia",
+    "Buddhist pilgrimage routes to Bali",
+    "Monsoon boat races of Kerala"
+   ],
+   "answer": 1,
+   "answerSource": "ai",
+   "subject": "History",
+   "topic": "Art & Culture – festivals",
+   "source": "Current affairs",
+   "type": "direct",
+   "explanation": "Both are observed in Odisha on Kartik Purnima and commemorate the voyages of Kalinga traders (sadhabas) to Bali, Java, Sumatra and Sri Lanka. Bali Jatra is held at Cuttack on the Mahanadi."
+  },
+  {
+   "id": "2026-W48-Q9",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 9,
+   "q": "Consider the following statements about Left-Wing Extremism in India:\n1. The Naxalbari uprising of 1967 took place in the Darjeeling district of West Bengal.\n2. CPI (Maoist) was formed in 2004 by merging the People's War Group and the Maoist Communist Centre of India.\n3. 'Police' and 'Public order' are subjects in the Union List.\nWhich of the statements given above are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 0,
+   "answerSource": "ai",
+   "subject": "Internal Security",
+   "topic": "Left-Wing Extremism",
+   "source": "Current affairs",
+   "type": "statement-based",
+   "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: police and public order are Entries 2 and 1 of the State List (List II)."
+  },
+  {
+   "id": "2026-W48-Q10",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 10,
+   "q": "The ₹11,000 crore scheme approved by the Union Cabinet in November 2026 for construction and infrastructure equipment (CIE) manufacturing is administered by which ministry?",
+   "options": [
+    "Ministry of Road Transport and Highways",
+    "Ministry of Commerce and Industry",
+    "Ministry of Heavy Industries",
+    "Ministry of Housing and Urban Affairs"
+   ],
+   "answer": 2,
+   "answerSource": "ai",
+   "subject": "Economy & Agriculture",
+   "topic": "Industrial policy",
+   "source": "Current affairs",
+   "type": "direct",
+   "explanation": "The Ministry of Heavy Industries runs the CIE scheme. It offers graded sales-linked incentives of 13% falling to 8% from FY 2026–27 to 2033–34."
+  },
+  {
+   "id": "2026-W48-Q11",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 11,
+   "q": "Under which of the following US laws are tariffs imposed after a USTR investigation into 'unreasonable or discriminatory' foreign trade practices?",
+   "options": [
+    "Section 232 of the Trade Expansion Act, 1962",
+    "Section 301 of the Trade Act, 1974",
+    "Section 122 of the Trade Act, 1974",
+    "Section 201 of the Trade Act, 1974"
+   ],
+   "answer": 1,
+   "answerSource": "ai",
+   "subject": "International Relations",
+   "topic": "US tariffs",
+   "source": "Current affairs",
+   "type": "direct",
+   "explanation": "Section 301 of the Trade Act, 1974 lets USTR act against foreign practices it finds unfair. It is the basis for the proposed 25% 'excess capacity' tariff on India. Section 232 covers national-security tariffs, Section 201 safeguards, and Section 122 balance-of-payments measures."
+  },
+  {
+   "id": "2026-W48-Q12",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 12,
+   "q": "Sheshnag Lake, seen in the news recently, drains into which river?",
+   "options": [
+    "Chenab",
+    "Lidder",
+    "Sindh (Kashmir)",
+    "Kishanganga"
+   ],
+   "answer": 1,
+   "answerSource": "ai",
+   "subject": "Geography",
+   "topic": "Places in news",
+   "source": "Current affairs",
+   "type": "direct",
+   "explanation": "Sheshnag Lake, on the Amarnath Yatra route in Anantnag district, drains via the Sheshnag stream into the Lidder, a tributary of the Jhelum."
+  },
+  {
+   "id": "2026-W48-Q13",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 13,
+   "q": "Consider the following statements:\n1. The Constituent Assembly adopted the Constitution of India on 26 November 1949.\n2. 26 November has been observed as Constitution Day since 2015.\n3. The Eighth Schedule of the Constitution currently lists 22 languages.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": 2,
+   "answerSource": "ai",
+   "subject": "Polity",
+   "topic": "Constitution Day",
+   "source": "Current affairs",
+   "type": "how-many",
+   "explanation": "All three are correct. The Constitution was adopted on 26 November 1949 and came into force on 26 January 1950. Constitution Day was declared in 2015, and the Eighth Schedule lists 22 languages."
+  },
+  {
+   "id": "2026-W48-Q14",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 14,
+   "q": "National Milk Day, observed in India on 26 November, marks the birth anniversary of:",
+   "options": [
+    "Tribhuvandas Patel",
+    "Verghese Kurien",
+    "M.S. Swaminathan",
+    "H.M. Dalaya"
+   ],
+   "answer": 1,
+   "answerSource": "ai",
+   "subject": "Economy & Agriculture",
+   "topic": "Dairy sector",
+   "source": "Current affairs",
+   "type": "direct",
+   "explanation": "Dr Verghese Kurien, the 'Father of the White Revolution', was born on 26 November 1921. He chaired NDDB from 1965 to 1998 and led Operation Flood."
+  },
+  {
+   "id": "2026-W48-Q15",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 15,
+   "q": "With reference to the star HE 1153−0518, studied recently by Indian astronomers, consider the following statements:\n1. It is a carbon-enhanced metal-poor star estimated to be more than 13 billion years old.\n2. It was studied using data from the Subaru Telescope.\n3. It has a higher iron content than the Sun.\nWhich of the statements given above are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 1,
+   "answerSource": "ai",
+   "subject": "Science & Technology",
+   "topic": "Astrophysics",
+   "source": "Current affairs",
+   "type": "statement-based",
+   "explanation": "Statements 1 and 2 are correct. The study by IIA Bengaluru and Dakshin Kamrup College used Subaru Telescope spectra. Statement 3 is wrong: the star has only about one-thousandth of the Sun's iron."
+  }
+ ],
+ "mains": [
+  {
+   "id": "2026-W48-M1",
+   "year": 2026,
+   "stage": "mains",
+   "paper": "GS2",
+   "number": 1,
+   "q": "The state visit of Nepal's Prime Minister in November 2026 tried to reset India–Nepal relations through development partnership and connectivity. Critically examine the opportunities and lasting irritants in the relationship.",
+   "marks": 10,
+   "words": 150,
+   "answerSource": "ai",
+   "subject": "International Relations",
+   "topic": "India–Nepal relations",
+   "source": "Current affairs",
+   "type": "critically examine",
+   "explanation": "Combines this week's visit outcomes with static India–Nepal issues.",
+   "outline": "Intro: Shared civilisational ties and an open border of about 1,751 km; the November 2026 visit adopted the 'Viksit Bharat and Samunnat Nepal' joint vision and signed eight MoUs.\nBody: Opportunities: cross-border power transmission (Inaruwa–New Purnea, Dododhara–Bareilly) and hydropower trade; an offshore IIT campus and capacity building; new transit through Deendayal Port; health and Ayurveda cooperation; the Surya Kiran exercise and the Gorkha link. Irritants: review of the 1950 Treaty; the Kalapani–Lipulekh–Limpiyadhura map dispute (2020); memories of the 2015 blockade; delays in projects such as Pancheshwar; China's growing presence (BRI, airports).\nConclusion: Deliver projects on time, keep sensitive issues in institutional dialogue, and frame the relationship as an equal, development-led partnership."
+  },
+  {
+   "id": "2026-W48-M2",
+   "year": 2026,
+   "stage": "mains",
+   "paper": "GS3",
+   "number": 2,
+   "q": "The failure of COP31 to agree on fossil-fuel transition and climate finance shows the gap between ambition and equity in climate negotiations. Discuss with reference to India's position.",
+   "marks": 10,
+   "words": 150,
+   "answerSource": "ai",
+   "subject": "Environment",
+   "topic": "Climate negotiations",
+   "source": "Current affairs",
+   "type": "discuss",
+   "explanation": "Uses the COP31 deadlock to test understanding of CBDR-RC, climate finance and trade-linked climate measures.",
+   "outline": "Intro: COP31 (Antalya, Türkiye) ended on 22 November 2026 without a final cover decision, after disputes over fossil-fuel language and quantified finance.\nBody: Ambition side: the 1.5°C pathway, the call to transition away from fossil fuels, and pressure from small island states and the EU. Equity side: unmet finance commitments (Article 9.1, the NCQG of $300 billion a year), the adaptation funding gap, and unilateral measures such as CBAM shifting the burden onto developing countries. India's position: CBDR-RC, climate justice, coordination through BASIC and the LMDC, and domestic action (renewable capacity growth, Mission LiFE, updated NDCs).\nConclusion: Ambition will only hold if developed countries deliver finance and technology transfer; India can help bridge the two sides as a voice of the Global South."
+  }
+ ]
+}
