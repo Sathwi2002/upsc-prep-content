@@ -1,6 +1,9 @@
 {
- "contentVersion": 0,
- "files": [],
+ "contentVersion": 1,
+ "files": [
+  "questions.json",
+  "analysis.json"
+ ],
  "packs": [
   "ca/2026-W48.json"
  ]

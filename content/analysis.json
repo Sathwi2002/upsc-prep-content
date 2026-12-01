@@ -1,0 +1,845 @@
+{
+ "overview": [
+  "Prelims GS-I has had 100 questions every year from 2014 to 2026 (1,300 in total). Economy & Agriculture has the most (275), then History incl. Art & Culture (215), Environment (191), Science & Technology (165), Polity (159), Geography (132) and International Relations (86). These seven subjects make up about 94% of the paper.",
+  "Question formats changed sharply in 2023: 'how many of the above' questions jumped from 3 (2022) to 39, and assertion-reason from 0 to 18. Both stayed high in 2024 (11 and 13) and 2025 (17 and 14). In 2026 they almost disappeared (2 and 0), and statement-based questions hit a record 67. Practise all four formats, because UPSC changes the mix without warning.",
+  "Direct one-line questions have fallen from 62 in 2015 to 17 in 2025 and 22 in 2026. Most questions now test several statements at once, so you need exact facts, not just familiarity with a topic.",
+  "Pure current-affairs questions rose from 3 in 2014 to 39 in 2026. That is the highest since 2016's 45, and up from 26 in 2025. Questions that mix static concepts with a current hook add another 19 to 39 a year. NCERT-only questions fell from 31 (2014) to 6 (2026). Standard reference books stay steady at about 24 to 36 a year, so they remain the base.",
+  "Prelims 2026 moved weight around: Polity dropped to 4 (it was 12 to 16 in 2020–25), while S&T (19), History (22) and IR (11) hit or neared their highs. Environment has fallen steadily from 20 (2021) to 9 (2026). Year-to-year swings are large, so cover every subject rather than betting on one.",
+  "Maps and places questions appear every year (2 to 13 a year). Geography 'Mapping Practice' alone gave 43 questions over 13 years. Weekly atlas work pays off.",
+  "Mains (2014 and 2016–26) is very stable. Ethics has had 19 questions almost every year since 2017, and Polity about 9 a year since 2018. Economy fell from 13 (2014, 2016) to 8–10. S&T rose from 2–3 to 5 a year in 2024–26. Internal Security (3–5) and IR (4 a year since 2017) are close to fixed.",
+  "The same topics come back in both stages: Union-State relations (a Mains Polity question in every year listed), Gandhian phase, Agriculture, Industries & Resources (Mains Geography in 11 of 12 years), Climate laws, and Global institutions. Studying these once for both Prelims and Mains is the best use of a working aspirant's limited time."
+ ],
+ "prelims": [
+  {
+   "subject": "Polity",
+   "perYear": {
+    "2014": 10,
+    "2015": 12,
+    "2016": 5,
+    "2017": 22,
+    "2018": 12,
+    "2019": 13,
+    "2020": 14,
+    "2021": 16,
+    "2022": 10,
+    "2023": 13,
+    "2024": 16,
+    "2025": 12,
+    "2026": 4
+   },
+   "summary": "159 questions, usually 10 to 16 a year, but only 4 in 2026. Salient features (19), parliamentary procedures (14), Supreme Court (11), Parliament structure (10) and DPSP (10) dominate. Amendment Process appeared in 6 of 8 years from 2018 to 2025. Questions test exact articles and procedures.",
+   "sources": "A standard Indian polity reference book and the bare Constitution for articles and schedules. Current hooks come from parliamentary sessions, constitutional amendments and important Supreme Court judgments.",
+   "likely": [
+    "Parliamentary procedures: motions, committees, budget process (3 in 2024, 2 in 2026)",
+    "Parliament structure and Presiding Officers",
+    "Amendment process and recent amendments",
+    "Governor and President: powers and discretion",
+    "Fundamental Rights and DPSP: interplay and judgments",
+    "Constitutional history and salient features"
+   ]
+  },
+  {
+   "subject": "History",
+   "perYear": {
+    "2014": 20,
+    "2015": 15,
+    "2016": 16,
+    "2017": 14,
+    "2018": 21,
+    "2019": 15,
+    "2020": 19,
+    "2021": 20,
+    "2022": 15,
+    "2023": 12,
+    "2024": 9,
+    "2025": 17,
+    "2026": 22
+   },
+   "summary": "",
+   "sources": "",
+   "likely": []
+  },
+  {
+   "subject": "Economy & Agriculture",
+   "perYear": {
+    "2014": 18,
+    "2015": 23,
+    "2016": 27,
+    "2017": 19,
+    "2018": 22,
+    "2019": 25,
+    "2020": 29,
+    "2021": 19,
+    "2022": 20,
+    "2023": 18,
+    "2024": 16,
+    "2025": 22,
+    "2026": 17
+   },
+   "summary": "The largest Prelims block: 275 questions, 16 to 29 a year (17 in 2026). Agriculture Basics (36), Banking (30) and External Sector (29) lead. Financial Markets is rising, with 3 to 4 a year in 2022–25. Questions are mostly concept-plus-current statement sets.",
+   "sources": "A standard Indian economy textbook plus NCERT macroeconomics for basic concepts, monetary policy and external sector. Use RBI policy updates, the Union Budget and the Economic Survey for current hooks on fiscal policy, MSME/infrastructure and markets.",
+   "likely": [
+    "Banking system and RBI regulation (3 questions in 2026)",
+    "Financial markets: instruments, regulators, new products",
+    "Fiscal policy and the Union Budget (3 questions in 2025)",
+    "MSME and infrastructure financing (3 each in 2023 and 2026)",
+    "Agriculture basics: crops, inputs, irrigation, MSP/PDS",
+    "External sector: balance of payments, exchange rate, trade"
+   ]
+  },
+  {
+   "subject": "Geography",
+   "perYear": {
+    "2014": 13,
+    "2015": 15,
+    "2016": 4,
+    "2017": 7,
+    "2018": 9,
+    "2019": 9,
+    "2020": 6,
+    "2021": 7,
+    "2022": 11,
+    "2023": 13,
+    "2024": 17,
+    "2025": 13,
+    "2026": 8
+   },
+   "summary": "132 questions, varying from 4 to 17 a year (8 in 2026). Mapping Practice is the single biggest topic (43, every year). Indian drainage (16) and heat budget (10 since 2019) also recur. The physical geography spread is wide but thin, so most topics appear only once or twice.",
+   "sources": "NCERT geography (classes 11–12, both physical and India) and a good atlas. Current news on places (conflict zones, straits, rivers, volcanoes) drives the map questions.",
+   "likely": [
+    "Places in the news: straits, seas, mountain passes, national parks",
+    "Indian rivers, tributaries and dams",
+    "Heat budget and atmospheric processes",
+    "Indian climate and monsoon behaviour",
+    "Volcanoes, plate tectonics and rocks",
+    "Distribution of minerals and industries"
+   ]
+  },
+  {
+   "subject": "Science & Technology",
+   "perYear": {
+    "2014": 13,
+    "2015": 12,
+    "2016": 11,
+    "2017": 8,
+    "2018": 11,
+    "2019": 14,
+    "2020": 15,
+    "2021": 10,
+    "2022": 13,
+    "2023": 14,
+    "2024": 10,
+    "2025": 15,
+    "2026": 19
+   },
+   "summary": "165 questions, rising to 19 in 2026, the highest in the dataset. Basics of Science (30) is the steady core. Defence technology is surging (3 in 2025, 5 in 2026). AI, quantum and blockchain each gave about 2 questions in 2026.",
+   "sources": "NCERT science (classes 6–10) for basics. Current affairs on ISRO missions, DRDO systems, biotech approvals and new digital and quantum technologies.",
+   "likely": [
+    "Defence systems: missiles, platforms, indigenous programmes",
+    "Space missions and launch vehicles",
+    "Biotechnology applications: gene editing, vaccines, GM crops",
+    "AI, quantum computing and semiconductors",
+    "Environmental technology: green hydrogen, carbon capture, batteries",
+    "Everyday physics, chemistry and biology concepts"
+   ]
+  },
+  {
+   "subject": "Environment",
+   "perYear": {
+    "2014": 21,
+    "2015": 15,
+    "2016": 18,
+    "2017": 13,
+    "2018": 11,
+    "2019": 17,
+    "2020": 12,
+    "2021": 20,
+    "2022": 17,
+    "2023": 13,
+    "2024": 14,
+    "2025": 11,
+    "2026": 9
+   },
+   "summary": "191 questions, but falling: 20 in 2021, then 17, 13, 14, 11 and 9 in 2026. Climate and environmental laws (37), conservation (28), conventions (28), species types (27) and pollution (26) carry the section. Questions are mostly factual statement sets on institutions, species and protocols.",
+   "sources": "A standard environment and ecology book for ecology basics, cycles and succession. Current affairs on COP outcomes, IUCN and species news, Ramsar sites, and Indian environmental laws and projects.",
+   "likely": [
+    "Climate negotiations, carbon markets and Indian climate laws",
+    "International conventions and their secretariats and provisions",
+    "Species in the news: status, habitat, endemism",
+    "Air and water pollution standards and pollutants",
+    "Protected areas, wetlands and Ramsar designations",
+    "Community ecology and succession concepts"
+   ]
+  },
+  {
+   "subject": "Ethics (GS-IV)",
+   "perYear": {
+    "2014": 0,
+    "2015": 0,
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 1,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0,
+    "2026": 3
+   },
+   "summary": "4 questions are tagged here (1 in 2020, 3 in 2026). They test reasoning about public administration rather than recall of facts.",
+   "sources": "General reading on public administration ethics. No dedicated Prelims preparation is needed.",
+   "likely": [
+    "Ethics in public administration",
+    "Situational and administrative judgement"
+   ]
+  },
+  {
+   "subject": "Indian Society",
+   "perYear": {
+    "2014": 2,
+    "2015": 0,
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 1,
+    "2022": 0,
+    "2023": 2,
+    "2024": 2,
+    "2025": 0,
+    "2026": 0
+   },
+   "summary": "7 questions in total (2014, 2021, 2023, 2024). Topics are women's issues, population and tribal empowerment. It is a minor area.",
+   "sources": "NCERT sociology, Census and National Family Health Survey (NFHS) data in the news.",
+   "likely": [
+    "Women and population indicators",
+    "Tribal and social empowerment"
+   ]
+  },
+  {
+   "subject": "International Relations",
+   "perYear": {
+    "2014": 3,
+    "2015": 7,
+    "2016": 13,
+    "2017": 8,
+    "2018": 4,
+    "2019": 3,
+    "2020": 2,
+    "2021": 3,
+    "2022": 10,
+    "2023": 8,
+    "2024": 6,
+    "2025": 8,
+    "2026": 11
+   },
+   "summary": "86 questions, rising again: 10 in 2022 and 11 in 2026. Global institutions (23) and multilateral or regional groupings (20) make up more than half. Questions are mostly about membership, mandates and headquarters.",
+   "sources": "Almost entirely current affairs: Ministry of External Affairs (MEA) briefings, summits (G20, BRICS, SCO, QUAD) and reports from UN bodies. Background on India's neighbourhood and connectivity projects.",
+   "likely": [
+    "UN and Bretton Woods bodies: mandates and reports",
+    "Regional and multilateral groupings: members and initiatives",
+    "Connectivity corridors and ports",
+    "India's neighbourhood developments (2 in 2026)",
+    "Europe and Africa in the news",
+    "Trade agreements and WTO issues"
+   ]
+  },
+  {
+   "subject": "Governance",
+   "perYear": {
+    "2014": 0,
+    "2015": 0,
+    "2016": 1,
+    "2017": 2,
+    "2018": 5,
+    "2019": 2,
+    "2020": 2,
+    "2021": 3,
+    "2022": 2,
+    "2023": 1,
+    "2024": 3,
+    "2025": 2,
+    "2026": 3
+   },
+   "summary": "26 questions, 1 to 5 a year. e-Governance (7) and constitutional and statutory bodies (6) lead. Emerging governance and policy implementation had 2 questions in 2026.",
+   "sources": "Current affairs on digital public infrastructure and regulators, plus a polity reference book for statutory bodies.",
+   "likely": [
+    "Digital governance platforms and digital public infrastructure",
+    "Statutory and regulatory bodies: composition and powers",
+    "New policy implementation mechanisms",
+    "Civil services reforms"
+   ]
+  },
+  {
+   "subject": "Social Justice",
+   "perYear": {
+    "2014": 0,
+    "2015": 1,
+    "2016": 5,
+    "2017": 6,
+    "2018": 5,
+    "2019": 2,
+    "2020": 0,
+    "2021": 1,
+    "2022": 2,
+    "2023": 4,
+    "2024": 3,
+    "2025": 0,
+    "2026": 2
+   },
+   "summary": "31 questions, 0 to 6 a year. Health & Education (10) and skill and employment schemes (5) lead. Questions focus on schemes and institutions.",
+   "sources": "Government scheme documents and current affairs on ministries for health, education, tribal affairs and women & child development.",
+   "likely": [
+    "Health and education schemes and missions",
+    "Provisions for tribal areas (Fifth/Sixth Schedule, Forest Rights Act (FRA), Panchayats (Extension to Scheduled Areas) Act (PESA))",
+    "Social groups: SC/ST/OBC welfare provisions",
+    "Skill and employment programmes"
+   ]
+  },
+  {
+   "subject": "Internal Security",
+   "perYear": {
+    "2014": 0,
+    "2015": 0,
+    "2016": 0,
+    "2017": 1,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 2,
+    "2024": 4,
+    "2025": 0,
+    "2026": 2
+   },
+   "summary": "Only 9 questions, but 4 in 2024 and 2 in 2026, mostly on Security Forces (6). It is a small but growing area.",
+   "sources": "Current affairs on central armed police forces, intelligence agencies and Ministry of Home Affairs (MHA) initiatives.",
+   "likely": [
+    "Security forces and agencies: mandates and ministries",
+    "Left-wing extremism and organised crime laws",
+    "Cybersecurity institutions"
+   ]
+  }
+ ],
+ "mains": [
+  {
+   "subject": "Polity",
+   "perYear": {
+    "2014": 7,
+    "2016": 7,
+    "2017": 8,
+    "2018": 10,
+    "2019": 9,
+    "2020": 9,
+    "2021": 8,
+    "2022": 9,
+    "2023": 9,
+    "2024": 9,
+    "2025": 9,
+    "2026": 9
+   },
+   "summary": "102 questions, steady at about 9 a year since 2018. Union-State relations appears in every year listed (16). Constitutional and non-constitutional bodies (15), the judiciary (14) and elections (10) form the core.",
+   "sources": "A standard polity reference book, landmark Supreme Court judgments, and reports such as the Sarkaria, Punchhi and Law Commission reports. Editorials on federalism and elections supply current examples.",
+   "likely": [
+    "Fiscal and legislative federalism, and Governor-State friction",
+    "Judicial review, judicial activism and appointments",
+    "Election Commission and electoral reforms",
+    "Working of constitutional and statutory bodies",
+    "Parliamentary functioning and committees",
+    "Local government devolution"
+   ]
+  },
+  {
+   "subject": "History",
+   "perYear": {
+    "2014": 9,
+    "2016": 7,
+    "2017": 7,
+    "2018": 5,
+    "2019": 6,
+    "2020": 6,
+    "2021": 6,
+    "2022": 6,
+    "2023": 6,
+    "2024": 6,
+    "2025": 6,
+    "2026": 6
+   },
+   "summary": "",
+   "sources": "",
+   "likely": []
+  },
+  {
+   "subject": "Economy & Agriculture",
+   "perYear": {
+    "2014": 13,
+    "2016": 13,
+    "2017": 11,
+    "2018": 10,
+    "2019": 9,
+    "2020": 9,
+    "2021": 8,
+    "2022": 8,
+    "2023": 9,
+    "2024": 8,
+    "2025": 10,
+    "2026": 8
+   },
+   "summary": "116 questions, but shrinking from 13 (2014, 2016) to 8–10 a year. Agriculture Basics (21) appears every year. Inclusive growth (9), MSME and infrastructure (8), agri marketing (7), irrigation (7) and energy (7) recur.",
+   "sources": "A standard economy text, the Economic Survey, the Union Budget, and NITI Aayog and agriculture ministry reports.",
+   "likely": [
+    "Agricultural productivity, cropping patterns and farm reforms",
+    "Agricultural marketing, MSP and PDS",
+    "Inclusive growth and unemployment",
+    "Infrastructure investment and MSMEs",
+    "Energy security and transition",
+    "Irrigation and water-use efficiency"
+   ]
+  },
+  {
+   "subject": "Geography",
+   "perYear": {
+    "2014": 7,
+    "2016": 2,
+    "2017": 8,
+    "2018": 4,
+    "2019": 5,
+    "2020": 8,
+    "2021": 8,
+    "2022": 8,
+    "2023": 6,
+    "2024": 6,
+    "2025": 6,
+    "2026": 7
+   },
+   "summary": "75 questions, 6 to 8 a year since 2020. Industries & Resources (22) appears in 11 of 12 years. Indian drainage, population and urbanisation, plate tectonics and cyclones recur. Answers are stronger with diagrams.",
+   "sources": "NCERT geography (classes 11–12) and an atlas. Current examples of disasters, mineral policy and urban issues.",
+   "likely": [
+    "Location factors for industries and resources",
+    "Rivers, river linking and water stress",
+    "Urbanisation and population distribution",
+    "Earthquakes, plate tectonics and volcanism",
+    "Cyclones and atmospheric circulation",
+    "Ocean currents and climate"
+   ]
+  },
+  {
+   "subject": "Science & Technology",
+   "perYear": {
+    "2014": 2,
+    "2016": 2,
+    "2017": 3,
+    "2018": 4,
+    "2019": 3,
+    "2020": 2,
+    "2021": 4,
+    "2022": 2,
+    "2023": 4,
+    "2024": 5,
+    "2025": 5,
+    "2026": 5
+   },
+   "summary": "41 questions, rising from 2–3 to 5 a year in 2024–26. Space technology (8) leads. Nuclear, agri-tech, environmental technology, AI and remote sensing are recent repeats.",
+   "sources": "Current affairs from ISRO, the Department of Atomic Energy (DAE), the Department of Biotechnology (DBT) and AI policy documents. Answers must link the technology to development uses.",
+   "likely": [
+    "Space programme and its applications",
+    "AI and semiconductors",
+    "Nuclear energy",
+    "Agri-biotech and remote sensing applications",
+    "Environmental technologies"
+   ]
+  },
+  {
+   "subject": "Environment",
+   "perYear": {
+    "2014": 3,
+    "2016": 1,
+    "2017": 1,
+    "2018": 4,
+    "2019": 5,
+    "2020": 2,
+    "2021": 3,
+    "2022": 3,
+    "2023": 3,
+    "2024": 2,
+    "2025": 3,
+    "2026": 2
+   },
+   "summary": "32 questions, 1 to 5 a year. Climate and environmental laws (11) and pollution (6) lead. Waste and impact assessment (2025, 2026) and wetlands recur.",
+   "sources": "Ministry of Environment (MoEFCC) policies, COP outcomes and editorials on pollution and environmental impact assessment (EIA).",
+   "likely": [
+    "Climate commitments and laws",
+    "Air and water pollution governance",
+    "Waste management and EIA",
+    "Wetland and aquatic ecosystem conservation"
+   ]
+  },
+  {
+   "subject": "Ethics (GS-IV)",
+   "perYear": {
+    "2014": 13,
+    "2016": 14,
+    "2017": 19,
+    "2018": 19,
+    "2019": 19,
+    "2020": 16,
+    "2021": 19,
+    "2022": 19,
+    "2023": 19,
+    "2024": 19,
+    "2025": 19,
+    "2026": 19
+   },
+   "summary": "The largest Mains block: 214 questions, with 19 almost every year since 2017. Ethics in Public Administration leads (32, with 7 in 2026), then thinkers (27) and civil service values (18). The case study families together appear every year.",
+   "sources": "A standard ethics book and the Second Administrative Reforms Commission (ARC) reports, especially 'Ethics in Governance'. Collect quotes from Indian and Western thinkers, and practise case studies on a timer.",
+   "likely": [
+    "Ethical dilemmas in public administration",
+    "Quotes from Indian and Western thinkers",
+    "Civil service values and probity",
+    "Emotional intelligence and attitude",
+    "Ethics in international relations and corporate governance",
+    "Case studies across all formats"
+   ]
+  },
+  {
+   "subject": "Indian Society",
+   "perYear": {
+    "2014": 5,
+    "2016": 5,
+    "2017": 5,
+    "2018": 7,
+    "2019": 6,
+    "2020": 9,
+    "2021": 6,
+    "2022": 6,
+    "2023": 7,
+    "2024": 7,
+    "2025": 6,
+    "2026": 6
+   },
+   "summary": "75 questions, 6 to 9 a year. Women, population and poverty (19), urbanisation and globalisation (17), salient features and diversity (15) and communalism/regionalism/secularism (13) are the core four.",
+   "sources": "NCERT sociology (classes 11–12), Census and NFHS data, and editorials on gender, migration and identity.",
+   "likely": [
+    "Women's empowerment and demographic change",
+    "Effects of globalisation and urbanisation on society",
+    "Family, caste and diversity",
+    "Communalism, regionalism and secularism",
+    "Tribal issues and the role of NGOs"
+   ]
+  },
+  {
+   "subject": "International Relations",
+   "perYear": {
+    "2014": 7,
+    "2016": 6,
+    "2017": 4,
+    "2018": 5,
+    "2019": 4,
+    "2020": 4,
+    "2021": 4,
+    "2022": 4,
+    "2023": 4,
+    "2024": 4,
+    "2025": 4,
+    "2026": 4
+   },
+   "summary": "53 questions, 4 a year since 2017. Global institutions (9), West Asia (8) and neighbourhood policy (6) lead. Diaspora and technology diplomacy appeared 4 times.",
+   "sources": "MEA annual reports, editorials and summit outcomes. Cover the bilateral relationships behind current events.",
+   "likely": [
+    "Reform of global institutions",
+    "India and West Asia",
+    "Neighbourhood policy",
+    "Multilateral groupings",
+    "Relations with the USA and Russia",
+    "Diaspora and technology diplomacy"
+   ]
+  },
+  {
+   "subject": "Governance",
+   "perYear": {
+    "2014": 4,
+    "2016": 6,
+    "2017": 4,
+    "2018": 5,
+    "2019": 4,
+    "2020": 4,
+    "2021": 5,
+    "2022": 4,
+    "2023": 3,
+    "2024": 5,
+    "2025": 5,
+    "2026": 3
+   },
+   "summary": "52 questions, 3 to 6 a year. Development models and SHGs (11), e-governance (9) and civil services (7) recur. Pressure groups appeared every alternate year from 2017 to 2025, and again in 2026.",
+   "sources": "Second ARC reports and government digital initiatives, plus editorials on transparency and the role of civil society.",
+   "likely": [
+    "SHGs, NGOs and development partnerships",
+    "e-Governance and digital public infrastructure",
+    "Civil services reform and accountability",
+    "Pressure groups and civil society",
+    "Effectiveness of statutory bodies"
+   ]
+  },
+  {
+   "subject": "Social Justice",
+   "perYear": {
+    "2014": 2,
+    "2016": 3,
+    "2017": 4,
+    "2018": 2,
+    "2019": 3,
+    "2020": 3,
+    "2021": 2,
+    "2022": 4,
+    "2023": 4,
+    "2024": 3,
+    "2025": 2,
+    "2026": 4
+   },
+   "summary": "36 questions, 2 to 4 a year. Health & Education (11) dominates, followed by poverty (5), social groups and food security (4 each).",
+   "sources": "Scheme evaluations, NFHS and Annual Status of Education Report (ASER) data, and the National Education Policy (NEP) and health policy documents.",
+   "likely": [
+    "Health and education outcomes",
+    "Poverty and the welfare framework",
+    "Food and nutrition security",
+    "Vulnerable sections: women, children, tribal communities"
+   ]
+  },
+  {
+   "subject": "Disaster Management",
+   "perYear": {
+    "2014": 1,
+    "2016": 4,
+    "2017": 1,
+    "2018": 1,
+    "2019": 2,
+    "2020": 3,
+    "2021": 2,
+    "2022": 2,
+    "2023": 1,
+    "2024": 2,
+    "2025": 0,
+    "2026": 2
+   },
+   "summary": "21 questions, 0 to 4 a year (2 in 2026). Hydro and climate disasters (8) and the disaster management framework (6) lead.",
+   "sources": "National Disaster Management Authority (NDMA) guidelines, the Sendai Framework and case studies of recent floods, heatwaves and landslides.",
+   "likely": [
+    "Floods, cyclones and heatwaves",
+    "Institutional framework for disaster management",
+    "Landslides and earthquakes"
+   ]
+  },
+  {
+   "subject": "Internal Security",
+   "perYear": {
+    "2014": 5,
+    "2016": 4,
+    "2017": 4,
+    "2018": 3,
+    "2019": 4,
+    "2020": 4,
+    "2021": 4,
+    "2022": 4,
+    "2023": 4,
+    "2024": 3,
+    "2025": 4,
+    "2026": 4
+   },
+   "summary": "47 questions, 3 to 5 a year. Security challenges (15), border management (12), left-wing extremism and organised crime (10) and cybersecurity (9, nearly every year) are reliable.",
+   "sources": "MHA annual reports and current affairs on border infrastructure, left-wing extremism (LWE) incidents and cyber incidents.",
+   "likely": [
+    "Cybersecurity and critical infrastructure",
+    "Border management and technology",
+    "Left-wing extremism and organised crime",
+    "Internal security challenges such as terror financing and radicalisation"
+   ]
+  }
+ ],
+ "sourceTrend": {
+  "2014": {
+   "Static + current": 21,
+   "Standard book": 31,
+   "Maps & places": 13,
+   "Current affairs": 3,
+   "NCERT/basic": 31,
+   "Reports & indices": 1
+  },
+  "2015": {
+   "Current affairs": 15,
+   "Static + current": 28,
+   "Standard book": 29,
+   "NCERT/basic": 18,
+   "Maps & places": 8,
+   "Reports & indices": 2
+  },
+  "2016": {
+   "Standard book": 18,
+   "Reports & indices": 3,
+   "NCERT/basic": 10,
+   "Current affairs": 45,
+   "Static + current": 22,
+   "Maps & places": 2
+  },
+  "2017": {
+   "Static + current": 25,
+   "NCERT/basic": 13,
+   "Current affairs": 28,
+   "Maps & places": 9,
+   "Standard book": 24,
+   "Reports & indices": 1
+  },
+  "2018": {
+   "Standard book": 32,
+   "NCERT/basic": 11,
+   "Reports & indices": 2,
+   "Static + current": 32,
+   "Current affairs": 16,
+   "Maps & places": 7
+  },
+  "2019": {
+   "Standard book": 36,
+   "Reports & indices": 3,
+   "Maps & places": 6,
+   "Current affairs": 14,
+   "NCERT/basic": 5,
+   "Static + current": 36
+  },
+  "2020": {
+   "Static + current": 36,
+   "NCERT/basic": 13,
+   "Standard book": 30,
+   "Current affairs": 12,
+   "Reports & indices": 2,
+   "Maps & places": 7
+  },
+  "2021": {
+   "Static + current": 24,
+   "NCERT/basic": 25,
+   "Standard book": 36,
+   "Current affairs": 13,
+   "Maps & places": 2
+  },
+  "2022": {
+   "Current affairs": 24,
+   "Standard book": 32,
+   "Static + current": 24,
+   "NCERT/basic": 9,
+   "Maps & places": 11
+  },
+  "2023": {
+   "Maps & places": 7,
+   "Static + current": 39,
+   "NCERT/basic": 13,
+   "Current affairs": 14,
+   "Standard book": 26,
+   "Reports & indices": 1
+  },
+  "2024": {
+   "NCERT/basic": 22,
+   "Maps & places": 9,
+   "Standard book": 27,
+   "Current affairs": 22,
+   "Static + current": 20
+  },
+  "2025": {
+   "Static + current": 26,
+   "Current affairs": 26,
+   "Standard book": 29,
+   "NCERT/basic": 11,
+   "Maps & places": 7,
+   "Reports & indices": 1
+  },
+  "2026": {
+   "Standard book": 26,
+   "NCERT/basic": 6,
+   "Current affairs": 39,
+   "Static + current": 19,
+   "Maps & places": 5,
+   "Aptitude": 3,
+   "Reports & indices": 2
+  }
+ },
+ "typeTrend": {
+  "2014": {
+   "Statement-based": 47,
+   "Direct": 41,
+   "Pairs / match": 12
+  },
+  "2015": {
+   "Direct": 62,
+   "Statement-based": 36,
+   "Pairs / match": 2
+  },
+  "2016": {
+   "Statement-based": 51,
+   "Direct": 45,
+   "Pairs / match": 4
+  },
+  "2017": {
+   "Statement-based": 48,
+   "Direct": 47,
+   "Pairs / match": 3,
+   "How many correct": 2
+  },
+  "2018": {
+   "Statement-based": 52,
+   "Direct": 42,
+   "Pairs / match": 6
+  },
+  "2019": {
+   "Statement-based": 45,
+   "Direct": 47,
+   "Pairs / match": 6,
+   "How many correct": 2
+  },
+  "2020": {
+   "Statement-based": 57,
+   "Direct": 37,
+   "Pairs / match": 5,
+   "How many correct": 1
+  },
+  "2021": {
+   "Statement-based": 56,
+   "Direct": 42,
+   "Pairs / match": 1,
+   "Assertion-reason": 1
+  },
+  "2022": {
+   "Direct": 32,
+   "Statement-based": 57,
+   "How many correct": 3,
+   "Pairs / match": 8
+  },
+  "2023": {
+   "How many correct": 39,
+   "Pairs / match": 8,
+   "Direct": 27,
+   "Assertion-reason": 18,
+   "Statement-based": 8
+  },
+  "2024": {
+   "Assertion-reason": 13,
+   "How many correct": 11,
+   "Statement-based": 40,
+   "Direct": 27,
+   "Pairs / match": 9
+  },
+  "2025": {
+   "How many correct": 17,
+   "Statement-based": 42,
+   "Pairs / match": 10,
+   "Assertion-reason": 14,
+   "Direct": 17
+  },
+  "2026": {
+   "Direct": 22,
+   "Statement-based": 67,
+   "Pairs / match": 9,
+   "How many correct": 2
+  }
+ }
+}
