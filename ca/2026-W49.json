@@ -1,0 +1,712 @@
+{
+ "week": "2026-W49",
+ "from": "28 Nov",
+ "to": "04 Dec 2026",
+ "headline": "Delimitation-linked women's quota passes; RBI hikes as growth surges",
+ "items": [
+  {
+   "id": "2026-W49-01",
+   "date": "3 Dec",
+   "title": "Parliament passes Constitution (132nd Amendment) Bill linking women's reservation to delimitation",
+   "summary": "In a special sitting, the government introduced the Constitution (132nd Amendment) Bill, 2026 in the Lok Sabha on 30 November, along with the Delimitation (Second) Bill, 2026 and the Union Territories Laws (Amendment) Second Bill, 2026. The Lok Sabha passed the amendment on 1 December by 363 votes to 166, and the Rajya Sabha passed it on 3 December by 177 votes to 65. The Bill raises the maximum strength of the Lok Sabha from 550 to 850 (up to 815 from States and 35 from UTs) and the cap on State Assemblies from 500 to 650. The first delimitation after it comes into force must raise every State's and UT's seats by 50%, using 2011 Census data, and State shares are frozen until 2051. One-third reservation for women now begins after that first delimitation instead of waiting for the census after the 2023 Act. An earlier attempt, the 131st Amendment Bill, was defeated in the Lok Sabha.",
+   "relevance": "This is core GS2 Polity: amending the Constitution under Article 368, delimitation (Articles 81, 82, 170), and women's reservation under the 106th Amendment. UPSC has asked about delimitation, the North–South population debate, and women's political representation.",
+   "subjects": [
+    "Polity",
+    "Governance"
+   ],
+   "gs": "GS2 · Polity",
+   "prelimsFacts": [
+    "Lok Sabha ceiling raised from 550 to 850 (815 States + 35 UTs); State Assembly ceiling raised from 500 to 650.",
+    "Every State/UT gets a uniform 50% increase in seats; delimitation uses the 2011 Census, and State shares are frozen until 2051.",
+    "Votes: Lok Sabha 363–166 (1 Dec); Rajya Sabha 177–65 (3 Dec). A two-thirds special majority was needed.",
+    "It affects the representation of States in Parliament, so under the proviso to Article 368(2) it needs ratification by at least half of the State legislatures.",
+    "Delimitation Commission under the companion Bill: chairperson is a serving or retired Supreme Court judge, plus the CEC (or an Election Commissioner nominated by the CEC) and the State Election Commissioner."
+   ],
+   "mainsAngle": "Does a uniform 50% increase with shares frozen until 2051 balance democratic equality (one person, one vote) against federal fairness to States that controlled their population?",
+   "staticLink": "Laxmikanth: Parliament (composition, delimitation) and Amendment of the Constitution (Art 368); 106th Amendment Act, 2023 (Nari Shakti Vandan)",
+   "source": "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026"
+  },
+  {
+   "id": "2026-W49-02",
+   "date": "4 Dec",
+   "title": "RBI MPC raises repo rate by 50 bps to 6%",
+   "summary": "The RBI's Monetary Policy Committee raised the policy repo rate by 50 basis points from 5.50% to 6%. The Standing Deposit Facility rate is now 5.75%, and the Marginal Standing Facility rate and Bank Rate are 6.25%. The tightening began with a 25 bps hike in October, so rates are up 75 bps in total in this cycle, after cuts in 2025. CPI inflation reached 6.1% in October, above the 6% upper tolerance limit. The RBI cited oil prices and El Niño risks. It raised its FY27 real GDP growth forecast to 7.5% and projected FY27 CPI inflation at 5.3%.",
+   "relevance": "Monetary policy tools, the MPC, and inflation targeting are standard GS3 Economy topics. Prelims regularly asks about the policy corridor (repo, SDF, MSF, Bank Rate) and the flexible inflation targeting framework.",
+   "subjects": [
+    "Economy & Agriculture"
+   ],
+   "gs": "GS3 · Economy",
+   "prelimsFacts": [
+    "Repo rate 6%, SDF 5.75%, MSF and Bank Rate 6.25%. The corridor runs 25 bps on either side of the repo rate.",
+    "Total tightening in this cycle is 75 bps (25 bps in October, 50 bps in December).",
+    "October CPI inflation was 6.1%, breaching the 4% ±2% target band set under the flexible inflation targeting framework.",
+    "The MPC is a 6-member statutory body under Section 45ZB of the RBI Act, 1934, inserted in 2016.",
+    "RBI's FY27 projections: real GDP 7.5%, CPI 5.3%."
+   ],
+   "mainsAngle": "Raising rates during 7.9% growth: should monetary policy tighten against supply-side (oil, El Niño) inflation, or should fiscal and supply measures do more of the work?",
+   "staticLink": "Ramesh Singh / NCERT Macroeconomics: Money & Banking, monetary policy instruments, flexible inflation targeting",
+   "source": "https://www.thestatesman.com/business/rbi-monetary-policy-december-2026-repo-rate-raised-by-50-bps-to-6-gdp-forecast-upgraded-1503670520.html"
+  },
+  {
+   "id": "2026-W49-03",
+   "date": "30 Nov",
+   "title": "Q2 FY27 GDP growth at 7.9%",
+   "summary": "MoSPI's estimates show real GDP grew 7.9% in July–September 2026 (Q2 FY27). That is up from 7.8% in Q1 and slightly below the 8.1% of Q2 FY26. The figure beat the Reuters poll estimate of 7.6% and the RBI's projection of 7.2%. Nominal GDP grew 12.5% and private consumption grew 7.1%. Secondary and tertiary sectors drove the growth.",
+   "relevance": "National income accounting, the gap between nominal and real growth, and the drivers of growth come up in GS3 and in Prelims economy questions.",
+   "subjects": [
+    "Economy & Agriculture"
+   ],
+   "gs": "GS3 · Economy",
+   "prelimsFacts": [
+    "Real GDP growth in Q2 FY27 (Jul–Sep 2026) was 7.9%; Q1 FY27 was 7.8%.",
+    "Nominal GDP grew 12.5%, so the implied GDP deflator was around 4.3%.",
+    "Private consumption grew 7.1%.",
+    "Quarterly GDP estimates are released by the National Statistics Office (NSO) under MoSPI."
+   ],
+   "mainsAngle": "Is high headline growth broad-based? Look at consumption, investment and the gap between nominal and real growth to judge how durable it is.",
+   "staticLink": "NCERT Macroeconomics: National Income Accounting; GDP deflator; base year and methodology",
+   "source": "https://ddnews.gov.in/en/indias-gdp-grows-7-9-in-july-september-quarter-beats-estimates-pm-modi-calls-country-a-global-bright-spot/"
+  },
+  {
+   "id": "2026-W49-04",
+   "date": "30 Nov",
+   "title": "Centre's fiscal deficit reaches 56.3% of FY27 target by October",
+   "summary": "Controller General of Accounts (CGA) data show the Centre's fiscal deficit for April–October 2026 at ₹9.54 lakh crore. That is 56.3% of the full-year Budget Estimate of ₹16.96 lakh crore, which is 4.3% of GDP. A year earlier, the deficit had reached 52.6% of the target by the same point. Total receipts were ₹19.51 lakh crore and total expenditure ₹29.05 lakh crore. Net tax revenue was ₹13.57 lakh crore, or 47.3% of the Budget Estimate.",
+   "relevance": "Types of deficit, the FRBM framework and fiscal consolidation are recurring Prelims and GS3 themes.",
+   "subjects": [
+    "Economy & Agriculture"
+   ],
+   "gs": "Prelims · Economy",
+   "prelimsFacts": [
+    "April–October FY27 fiscal deficit was ₹9.54 lakh crore, 56.3% of the Budget Estimate.",
+    "The FY27 target is ₹16.96 lakh crore, or 4.3% of GDP.",
+    "The CGA, under the Department of Expenditure in the Ministry of Finance, publishes the monthly accounts.",
+    "Fiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts)."
+   ],
+   "mainsAngle": "With rising rates and inflation, can the Centre keep to its fiscal glide path without cutting capital expenditure?",
+   "staticLink": "Budgeting: deficit concepts, FRBM Act 2003 and its amendments, debt-to-GDP anchor",
+   "source": "https://www.businesstoday.in/india/story/indias-fiscal-deficit-hits-56-3-of-full-year-target-by-october-end-govt-data-570322-2026-11-30"
+  },
+  {
+   "id": "2026-W49-05",
+   "date": "1 Dec",
+   "title": "Gross GST collections rise 27.2% to ₹2.16 lakh crore in November",
+   "summary": "Gross GST collections for November 2026 were ₹2,16,548 crore, 27.2% higher than ₹1.70 lakh crore in November 2025. Gross GST on imports rose 40.7% to ₹64,697 crore. Refunds more than doubled to ₹38,865 crore. Maharashtra collected the most, followed by Karnataka. Cumulative April–November collections reached ₹16.94 lakh crore, up 14.8%.",
+   "relevance": "GST's structure (CGST, SGST, IGST, cess), the GST Council (Article 279A) and fiscal federalism are standard Prelims and GS3 topics.",
+   "subjects": [
+    "Economy & Agriculture"
+   ],
+   "gs": "Prelims · Economy",
+   "prelimsFacts": [
+    "November 2026 gross GST was ₹2.16 lakh crore, up 27.2% year on year.",
+    "GST on imports rose 40.7% to ₹64,697 crore. IGST is levied on imports and inter-State supplies.",
+    "Highest collection: Maharashtra, followed by Karnataka.",
+    "GST was introduced through the 101st Constitutional Amendment Act, 2016. The GST Council is set up under Article 279A."
+   ],
+   "mainsAngle": "Strong GST buoyancy alongside surging import revenue: what does it say about domestic demand compared with price effects?",
+   "staticLink": "Indirect taxation: GST structure, GST Council, compensation to States",
+   "source": "https://newsonair.gov.in/gross-gst-collections-rise-over-27-to-%e2%82%b92-16-lakh-crore-in-november/"
+  },
+  {
+   "id": "2026-W49-06",
+   "date": "1 Dec",
+   "title": "Alternative Mechanism approves monetisation of MTNL assets worth over ₹1,162 crore",
+   "summary": "The Cabinet-delegated Alternative Mechanism approved asset monetisation proposals worth over ₹1,162 crore. They cover three MTNL land-and-building properties in New Delhi, at Hauz Khas, Vasant Vihar and Chanakyapuri. The National Land Monetisation Corporation (NLMC) handles the monetisation. In early November, an Inter-Ministerial Group had recommended CPSE surplus land and building proposals worth over ₹1,100 crore to the Alternative Mechanism. The aim is to unlock value from non-core assets of public sector enterprises.",
+   "relevance": "Asset monetisation, disinvestment and CPSE reform are GS3 topics on resource mobilisation and public sector efficiency.",
+   "subjects": [
+    "Economy & Agriculture",
+    "Governance"
+   ],
+   "gs": "GS3 · Economy",
+   "prelimsFacts": [
+    "Over ₹1,162 crore approved, covering three MTNL properties in New Delhi (Hauz Khas, Vasant Vihar, Chanakyapuri).",
+    "The National Land Monetisation Corporation (NLMC), set up in 2022, monetises surplus land and buildings of CPSEs.",
+    "The approval route is an Inter-Ministerial Group recommendation followed by a decision of the Alternative Mechanism, to which the Cabinet has delegated powers.",
+    "The National Monetisation Pipeline was launched in 2021."
+   ],
+   "mainsAngle": "Monetising non-core assets versus outright disinvestment: which raises more value and keeps accountability for the public sector?",
+   "staticLink": "Public sector reforms: disinvestment policy, DIPAM, National Monetisation Pipeline",
+   "source": "https://www.psuconnect.in/ministry-of-india-news/government-approves-monetisation-of-three-prime-mtnl-properties-in-new-delhi-worth-over-1162-crore/68675"
+  },
+  {
+   "id": "2026-W49-07",
+   "date": "28 Nov",
+   "title": "Power Ministers' Conference ends with State commitments on resource adequacy and storage",
+   "summary": "A national conference of State and UT Power Ministers, chaired by Union Power Minister Manohar Lal, was held in New Delhi on 27–28 November. It was the first such national meeting since 2024. Twenty-eight States and 8 UTs committed to time-bound steps on resource adequacy, energy storage, smart metering and grievance redressal. States will review their Resource Adequacy Plans up to FY2029-30 and submit them within one month. The package also includes a 15-fold expansion in energy storage. Installed generation capacity is targeted to more than double, to 1,297 GW, by 2035-36.",
+   "relevance": "Energy security, integrating renewables into the grid, DISCOM finances and India's non-fossil targets are GS3 Infrastructure and Environment themes.",
+   "subjects": [
+    "Economy & Agriculture",
+    "Environment"
+   ],
+   "gs": "GS3 · Infrastructure",
+   "prelimsFacts": [
+    "Conference held 27–28 November 2026 in New Delhi, chaired by Union Power Minister Manohar Lal.",
+    "States will submit revised Resource Adequacy Plans up to FY2029-30 within one month.",
+    "Installed capacity target of 1,297 GW by 2035-36; energy storage to expand 15-fold.",
+    "Electricity is in the Concurrent List (Entry 38, List III)."
+   ],
+   "mainsAngle": "Why is energy storage and resource adequacy planning now the bottleneck for India's renewable transition, and what role must States play?",
+   "staticLink": "Infrastructure: Energy (power sector structure, DISCOM reforms, NDC non-fossil target)",
+   "source": "https://ddindia.co.in/2026/11/states-commit-to-15-fold-expansion-in-power-storage-clear-government-electricity-dues-within-a-quarter/"
+  },
+  {
+   "id": "2026-W49-08",
+   "date": "3 Dec",
+   "title": "India becomes part of the multinational UNESCO inscription of Henna",
+   "summary": "The UNESCO Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage, meeting in Xiamen, China, extended the multinational inscription of Henna to include India. The element was first inscribed in 2024 on a nomination by Arab States, and India now joins 16 Arab States in it. It is India's 17th element on the Representative List of the Intangible Cultural Heritage of Humanity. Deepavali, inscribed in December 2025, was the 16th.",
+   "relevance": "UNESCO intangible heritage lists are a favourite Art & Culture topic in Prelims, especially India's inscribed elements and the 2003 Convention.",
+   "subjects": [
+    "History",
+    "International Relations"
+   ],
+   "gs": "Prelims · Art & Culture",
+   "prelimsFacts": [
+    "Henna (Mehendi) is India's 17th element on UNESCO's Representative List of Intangible Cultural Heritage.",
+    "It is a multinational inscription first made in 2024, and India joins 16 Arab States.",
+    "The Committee session was held in Xiamen, China, in December 2026.",
+    "Deepavali was India's 16th element (December 2025).",
+    "The Intangible Cultural Heritage lists come from the UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage, 2003."
+   ],
+   "mainsAngle": "How do multinational inscriptions such as Henna reflect shared cultural heritage, and how can India use them as soft power?",
+   "staticLink": "Art & Culture: UNESCO ICH list of India (Ramlila, Kumbh Mela, Garba, Durga Puja in Kolkata, Deepavali, etc.)",
+   "source": "https://www.unesco.org/en/articles/henna-now-indias-17th-element-unescos-representative-list-intangible-cultural-heritage-humanity"
+  },
+  {
+   "id": "2026-W49-09",
+   "date": "1 Dec",
+   "title": "President inaugurates 27th Hornbill Festival on Nagaland's 64th Statehood Day",
+   "summary": "President Droupadi Murmu inaugurated the 27th Hornbill Festival at the Naga Heritage Village, Kisama, near Kohima, on 1 December, Nagaland's 64th Statehood Day. The festival runs until 10 December and includes the State's tribes. The President called it the 'Festival of Festivals' and said it had raised Nagaland's profile on India's tourism map. The festival is named after the hornbill, a bird that appears widely in Naga folklore.",
+   "relevance": "Festivals and places in the North-East are common in Prelims, and tribal culture links to GS1 Indian Society.",
+   "subjects": [
+    "Indian Society",
+    "History"
+   ],
+   "gs": "Prelims · Art & Culture",
+   "prelimsFacts": [
+    "Venue: Naga Heritage Village, Kisama, near Kohima; the festival runs 1–10 December.",
+    "1 December is Nagaland Statehood Day. The State was inaugurated on 1 December 1963 and 2026 marks the 64th.",
+    "Special provisions for Nagaland are in Article 371A.",
+    "The Great Hornbill is the State bird of Arunachal Pradesh and Kerala."
+   ],
+   "mainsAngle": "Cultural festivals as a way to promote tourism and strengthen identity in the North-East: what are the opportunities and the risks of commodifying culture?",
+   "staticLink": "Art & Culture: festivals of North-East India; Polity: Article 371A",
+   "source": "https://theprint.in/india/president-murmu-inaugurates-nagalands-hornbill-festival/3114481/"
+  },
+  {
+   "id": "2026-W49-10",
+   "date": "3 Dec",
+   "title": "Quad Counterterrorism Working Group adopts High-Level Principles on Counterterrorism",
+   "summary": "The fourth meeting of the Quad Counterterrorism Working Group was held in Canberra, Australia. India, the United States, Japan and Australia endorsed High-Level Principles on Counterterrorism, organised around prevention and mitigation, detection and response, and resilience. They also endorsed documents on strategic communications, cooperation among diplomatic missions, and interdiction tools, building on a Quad exercise held in June 2026. The joint statement unequivocally condemned terrorism in all its forms, including cross-border terrorism, and discussed terrorists' use of emerging technologies.",
+   "relevance": "The Quad and India's counterterrorism diplomacy are GS2 International Relations and GS3 Internal Security topics. 'Cross-border terrorism' language matters for India–Pakistan questions.",
+   "subjects": [
+    "International Relations",
+    "Internal Security"
+   ],
+   "gs": "GS2 · IR",
+   "prelimsFacts": [
+    "This was the fourth Quad CTWG meeting, held in Canberra.",
+    "The High-Level Principles have three pillars: prevention and mitigation, detection and response, and resilience.",
+    "Quad members: India, USA, Japan, Australia.",
+    "The joint statement explicitly condemns cross-border terrorism."
+   ],
+   "mainsAngle": "Is the Quad moving from a maritime-security focus to a broader security agenda? Assess what that means for India's counterterrorism goals.",
+   "staticLink": "IR: Quad (origins 2004 tsunami core group, 2017 revival), Indo-Pacific strategy",
+   "source": "https://www.dfat.gov.au/news/quad-counterterrorism-working-group-2026-joint-statement"
+  },
+  {
+   "id": "2026-W49-11",
+   "date": "4 Dec",
+   "title": "Second India–Angola Joint Commission Meeting; seven MoUs signed",
+   "summary": "External Affairs Minister S. Jaishankar and Angola's Minister of External Relations Téte António co-chaired the second India–Angola Joint Commission Meeting in New Delhi. The two sides signed seven MoUs and agreements covering air services, sustainable urban development, higher education, science and technology, broadcasting, vocational education and tourism. The Joint Commission was set up under an agreement signed on 30 January 2017, and its first meeting was held virtually on 7 September 2020. The third meeting will be held in Luanda at an early date.",
+   "relevance": "India–Africa relations, energy security (Angola is an oil supplier) and South–South cooperation are part of GS2.",
+   "subjects": [
+    "International Relations"
+   ],
+   "gs": "GS2 · IR",
+   "prelimsFacts": [
+    "Second JCM held 4 December 2026 in New Delhi; the third is to be held in Luanda.",
+    "Seven MoUs and agreements were signed, including on air services and broadcasting.",
+    "The Joint Commission agreement was signed on 30 January 2017; the first JCM was virtual, on 7 September 2020.",
+    "Angola, capital Luanda, is on Africa's south-west Atlantic coast and is a former OPEC member (it left OPEC with effect from 1 January 2024)."
+   ],
+   "mainsAngle": "Beyond oil: how can India diversify its partnerships with Lusophone Africa through capacity building and connectivity?",
+   "staticLink": "IR: India–Africa relations (IAFS, ITEC, Lines of Credit); Geography: Africa political map",
+   "source": "https://ddnews.gov.in/en/india-and-angola-sign-seven-mous-agreements-after-second-joint-commission-meeting/"
+  },
+  {
+   "id": "2026-W49-12",
+   "date": "1 Dec",
+   "title": "India and Malaysia hold first UNSCR 1540 peer review on export controls",
+   "summary": "From 30 November to 1 December, the Ministry of External Affairs hosted India's first peer review on export controls with Malaysia in New Delhi. It was held with the UN Office for Disarmament Affairs (UNODA). Officials from Malaysia's Ministry of Investment, Trade and Industry took part, and discussions covered strategic trade controls. UN Security Council Resolution 1540 requires States to prevent non-State actors from acquiring weapons of mass destruction and their delivery systems.",
+   "relevance": "Non-proliferation regimes, export control groups (MTCR, Wassenaar, Australia Group, NSG) and UNSC resolutions are recurring GS2 and Prelims themes.",
+   "subjects": [
+    "International Relations",
+    "Internal Security"
+   ],
+   "gs": "GS2 · IR",
+   "prelimsFacts": [
+    "UNSCR 1540 was adopted in 2004 under Chapter VII of the UN Charter and targets WMD proliferation to non-State actors.",
+    "The peer review was held with UNODA in New Delhi on 30 November–1 December 2026.",
+    "India's export-control laws include the WMD and their Delivery Systems Act, 2005 and the Foreign Trade (Development and Regulation) Act, 1992 (SCOMET list).",
+    "India is a member of the MTCR, the Wassenaar Arrangement and the Australia Group, but not the NSG."
+   ],
+   "mainsAngle": "India as a responsible nuclear State: how strategic trade controls strengthen its case for NSG membership.",
+   "staticLink": "IR/Security: non-proliferation regimes (NPT, NSG, MTCR, Wassenaar, Australia Group)",
+   "source": "https://newsonair.gov.in/india-and-malaysia-hold-first-peer-review-on-export-controls-in-new-delhi/"
+  },
+  {
+   "id": "2026-W49-13",
+   "date": "30 Nov",
+   "title": "CyberEx-2026 joint cyber exercise begins under HQ IDS",
+   "summary": "CyberEx-2026, a joint cyber exercise, began in New Delhi on 30 November under Headquarters Integrated Defence Staff (HQ IDS) and runs until 11 December. More than 120 participants from defence stakeholders and national-level agencies are taking part. The exercise combines training with hands-on drills in simulated cyber-threat environments. Its aim is better preparedness and coordination between agencies against evolving cyber threats.",
+   "relevance": "Cybersecurity and India's cyber-defence architecture are GS3 Internal Security topics. UPSC has asked about cyber warfare and critical information infrastructure.",
+   "subjects": [
+    "Internal Security",
+    "Science & Technology"
+   ],
+   "gs": "GS3 · Security",
+   "prelimsFacts": [
+    "CyberEx-2026 runs 30 November–11 December 2026 under HQ IDS, New Delhi.",
+    "More than 120 participants from defence and national agencies.",
+    "The Defence Cyber Agency functions under HQ IDS.",
+    "CERT-In (under MeitY) and NCIIPC (under NTRO) are the national nodal cyber bodies."
+   ],
+   "mainsAngle": "Is India's cyber-security architecture, spread across many agencies, enough? Make the case for a stronger central structure and legal framework.",
+   "staticLink": "Internal Security: cyber security (National Cyber Security Policy 2013, CERT-In, NCIIPC, Defence Cyber Agency)",
+   "source": "https://newsonair.gov.in/cyberex-2026-joint-cyber-exercise-commences-under-aegis-of-hq-ids-in-new-delhi/"
+  },
+  {
+   "id": "2026-W49-14",
+   "date": "4 Dec",
+   "title": "Navy Day 2026: 'Surakshit Sagar, Samridh Bharat'",
+   "summary": "India marked Navy Day on 4 December under the theme 'Surakshit Sagar, Samridh Bharat'. The day commemorates Operation Trident, the Indian Navy's strike on Karachi during the 1971 India–Pakistan war. The Navy held an Operational Demonstration at Ernakulam Wharf, Kochi, on 3 December, with the Chief of the Naval Staff as Chief Guest. On 4 December it held its first Ceremonial Divisions at the new Nausena Bhawan in New Delhi.",
+   "relevance": "Maritime security, the Navy's role in the Indian Ocean Region and 1971 war history are relevant to GS3 Security and Prelims.",
+   "subjects": [
+    "Internal Security",
+    "History"
+   ],
+   "gs": "Prelims · Security",
+   "prelimsFacts": [
+    "Navy Day is 4 December and commemorates Operation Trident (1971), the attack on Karachi harbour.",
+    "The 2026 theme was 'Surakshit Sagar, Samridh Bharat'.",
+    "The Operational Demonstration was held at Kochi (Ernakulam Wharf) on 3 December 2026.",
+    "The first Ceremonial Divisions were held at Nausena Bhawan, New Delhi."
+   ],
+   "mainsAngle": "Securing the seas for prosperity: assess the Indian Navy's role in India's SAGAR/MAHASAGAR vision and its blue economy goals.",
+   "staticLink": "Security: maritime security, IOR strategy; Modern History: 1971 war",
+   "source": "https://newsonair.gov.in/navy-day-2026-celebrated-with-grand-ceremony-at-gateway-of-india/"
+  },
+  {
+   "id": "2026-W49-15",
+   "date": "30 Nov",
+   "title": "Adi Karmayogi Abhiyan Phase II: building permanent village institutions in tribal areas",
+   "summary": "The Ministry of Tribal Affairs set out Phase II of the Adi Karmayogi Abhiyan, which turns the 2025 mobilisation campaign into permanent village institutions. The target is an Adi Sewa Kendra (ASK) in each of 76,963 tribal villages covered under DA-JGUA and PM-JANMAN, with at least two trained Adi Karmayogi Volunteers (AKVs) per village, about 1.54 lakh in all. As of November 2026, 65,419 ASKs and 1,35,729 AKVs had been registered. ASKs act as single-window centres for scheme information, documentation and grievance redressal, often housed in Panchayat Bhawans, schools or Anganwadi centres.",
+   "relevance": "Tribal welfare, last-mile delivery and grassroots governance fall under GS2 (welfare schemes for vulnerable sections) and GS2 Governance.",
+   "subjects": [
+    "Social Justice",
+    "Governance"
+   ],
+   "gs": "GS2 · Social Justice",
+   "prelimsFacts": [
+    "Target: 76,963 villages under DA-JGUA (Dharti Aaba Janjatiya Gram Utkarsh Abhiyan) and PM-JANMAN.",
+    "At least two Adi Karmayogi Volunteers per village, about 1.54 lakh in total.",
+    "65,419 ASKs and 1,35,729 AKVs registered as of November 2026.",
+    "PM-JANMAN targets Particularly Vulnerable Tribal Groups (PVTGs); there are 75 PVTGs."
+   ],
+   "mainsAngle": "From campaign to institution: can community volunteer cadres fix last-mile delivery gaps in tribal areas without duplicating Gram Sabhas under PESA?",
+   "staticLink": "Social Justice: Scheduled Tribes (Fifth/Sixth Schedule, PESA 1996, FRA 2006, PVTGs)",
+   "source": "https://www.drishtiias.com/daily-updates/daily-news-analysis/adi-karmayogi-abhiyan-1"
+  },
+  {
+   "id": "2026-W49-16",
+   "date": "1 Dec",
+   "title": "World AIDS Day: 10 States and 250 districts recognised for meeting 95-95-95 targets",
+   "summary": "World AIDS Day 2026 was observed under the theme 'Ending AIDS Starts with Access'. At the national event in New Delhi, led by MoS Health Anupriya Patel with Health Minister J.P. Nadda speaking virtually, ten States and 250 districts were recognised for achieving the 95-95-95 HIV targets. Coverage linked the day to the roadmap for the next phase of the National AIDS and STD Control Programme (NACP-VI). NACO has observed World AIDS Day every 1 December since 1992.",
+   "relevance": "Public health programmes, Sustainable Development Goal 3.3 (ending AIDS by 2030) and health governance are part of GS2 Social Justice.",
+   "subjects": [
+    "Social Justice"
+   ],
+   "gs": "GS2 · Health",
+   "prelimsFacts": [
+    "The 2026 theme was 'Ending AIDS Starts with Access'.",
+    "UNAIDS 95-95-95 targets: 95% of people with HIV know their status, 95% of those diagnosed are on treatment, and 95% of those on treatment are virally suppressed.",
+    "Ten States and 250 districts were recognised for meeting the 95-95-95 targets.",
+    "NACO, under MoHFW, runs the National AIDS and STD Control Programme. The HIV and AIDS (Prevention and Control) Act was passed in 2017."
+   ],
+   "mainsAngle": "With most targets nearly met, the hard part of ending AIDS by 2030 is reaching key populations and tackling stigma. How should NACP-VI do that?",
+   "staticLink": "Social Justice: Health (NACP phases, HIV/AIDS Act 2017, SDG 3)",
+   "source": "https://newsonair.gov.in/world-aids-day-observed-today-to-raise-awareness-about-hiv/"
+  },
+  {
+   "id": "2026-W49-17",
+   "date": "3 Dec",
+   "title": "President confers National Awards for Empowerment of Persons with Disabilities",
+   "summary": "On International Day of Persons with Disabilities, President Droupadi Murmu presented the National Awards for the Empowerment of Persons with Disabilities for 2026 in New Delhi. The Department of Empowerment of Persons with Disabilities (Ministry of Social Justice and Empowerment) organised the ceremony. Thirty-two individuals and institutions were honoured in Individual Excellence and Institutional categories. The President called for an accessible and inclusive India and pointed to the growth of assistive technologies.",
+   "relevance": "The rights of persons with disabilities (RPwD Act 2016, UNCRPD) and accessibility are GS2 vulnerable-sections topics.",
+   "subjects": [
+    "Social Justice"
+   ],
+   "gs": "GS2 · Social Justice",
+   "prelimsFacts": [
+    "International Day of Persons with Disabilities is 3 December (proclaimed by the UN General Assembly in 1992).",
+    "32 individuals and institutions were honoured in 2026.",
+    "The RPwD Act, 2016 recognises 21 types of disability (up from 7 under the 1995 Act).",
+    "India has ratified the UN Convention on the Rights of Persons with Disabilities (UNCRPD)."
+   ],
+   "mainsAngle": "Beyond awards: how far has the Accessible India Campaign closed the gap between the RPwD Act's promises and what people actually experience?",
+   "staticLink": "Social Justice: Persons with disabilities (RPwD Act 2016, Accessible India Campaign, UNCRPD)",
+   "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2345260"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "2026-W49-Q1",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 1,
+   "q": "With reference to the Constitution (132nd Amendment) Bill, 2026, consider the following statements:\n1. It raises the maximum strength of the Lok Sabha to 850.\n2. It provides for a uniform 50% increase in the seats of every State and Union Territory at the first delimitation after it commences.\n3. It extends the freeze on inter-State allocation of Lok Sabha seats until 2051.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": 2,
+   "answerSource": "ai",
+   "subject": "Polity",
+   "topic": "Delimitation and women's reservation",
+   "source": "Current affairs",
+   "type": "how-many",
+   "explanation": "All three are correct. The Bill raises the Lok Sabha ceiling from 550 to 850, requires a uniform 50% increase in seats at the first delimitation, and freezes State shares until 2051 (PRS)."
+  },
+  {
+   "id": "2026-W49-Q2",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 2,
+   "q": "A constitutional amendment affecting the representation of States in Parliament requires, in addition to a special majority in both Houses:",
+   "options": [
+    "Approval of the Inter-State Council",
+    "Ratification by the legislatures of not less than one-half of the States",
+    "Ratification by the legislatures of two-thirds of the States",
+    "A national referendum"
+   ],
+   "answer": 1,
+   "answerSource": "ai",
+   "subject": "Polity",
+   "topic": "Article 368",
+   "source": "Current affairs",
+   "type": "single-correct",
+   "explanation": "Under the proviso to Article 368(2), amendments affecting matters such as the representation of States in Parliament must be ratified by the legislatures of at least half of the States before Presidential assent. The 132nd Amendment Bill therefore needs State ratification."
+  },
+  {
+   "id": "2026-W49-Q3",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 3,
+   "q": "Following the RBI's policy announcement of 4 December 2026, which one of the following correctly matches the policy rates?",
+   "options": [
+    "Repo 6.00%, SDF 5.75%, MSF 6.25%",
+    "Repo 6.00%, SDF 5.50%, MSF 6.50%",
+    "Repo 5.75%, SDF 5.50%, MSF 6.00%",
+    "Repo 6.25%, SDF 6.00%, MSF 6.50%"
+   ],
+   "answer": 0,
+   "answerSource": "ai",
+   "subject": "Economy & Agriculture",
+   "topic": "Monetary policy",
+   "source": "Current affairs",
+   "type": "single-correct",
+   "explanation": "The MPC raised the repo rate 50 bps to 6%. The SDF sits 25 bps below it at 5.75%, and the MSF and Bank Rate 25 bps above it at 6.25%."
+  },
+  {
+   "id": "2026-W49-Q4",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 4,
+   "q": "Consider the following statements about the Monetary Policy Committee (MPC) of India:\n1. It is a statutory body constituted under the RBI Act, 1934.\n2. It has six members, of whom three are nominated by the Central Government.\n3. The Governor has a casting vote in case of a tie.\nWhich of the statements given above are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 3,
+   "answerSource": "ai",
+   "subject": "Economy & Agriculture",
+   "topic": "Monetary policy",
+   "source": "Current affairs",
+   "type": "statement",
+   "explanation": "The MPC was created under Section 45ZB of the RBI Act (inserted in 2016). It has six members: three from the RBI, including the Governor, and three external members appointed by the Centre. The Governor has a casting vote."
+  },
+  {
+   "id": "2026-W49-Q5",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 5,
+   "q": "India's real GDP grew 7.9% and nominal GDP 12.5% in Q2 FY27. Which of the following is the best inference?",
+   "options": [
+    "The economy experienced deflation during the quarter",
+    "The implicit GDP deflator rose by roughly 4–5%",
+    "Real GDP growth exceeded nominal growth because of subsidies",
+    "Net indirect taxes were negative"
+   ],
+   "answer": 1,
+   "answerSource": "ai",
+   "subject": "Economy & Agriculture",
+   "topic": "National income",
+   "source": "Current affairs",
+   "type": "single-correct",
+   "explanation": "Nominal growth is roughly real growth plus the change in the GDP deflator. 12.5 − 7.9 ≈ 4.6%, so the price level measured by the deflator rose."
+  },
+  {
+   "id": "2026-W49-Q6",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 6,
+   "q": "With reference to the Henna element on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity, consider the following statements:\n1. India joined the element as part of a multinational inscription in December 2026.\n2. It is India's 17th element on the list.\n3. The element was first inscribed on a nomination by South Asian countries.\nWhich of the statements given above are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 1,
+   "answerSource": "ai",
+   "subject": "History",
+   "topic": "UNESCO intangible heritage",
+   "source": "Current affairs",
+   "type": "statement",
+   "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: Henna was first inscribed in 2024 on a nomination by Arab States, and India joins 16 Arab States."
+  },
+  {
+   "id": "2026-W49-Q7",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 7,
+   "q": "Consider the following pairs (Event/Festival : State):\n1. Hornbill Festival : Nagaland\n2. Kisama Heritage Village : Manipur\n3. Statehood Day on 1 December : Nagaland\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": 1,
+   "answerSource": "ai",
+   "subject": "Indian Society",
+   "topic": "Festivals of North-East",
+   "source": "Current affairs",
+   "type": "pairs",
+   "explanation": "Pairs 1 and 3 are correct. Kisama (Naga Heritage Village) is near Kohima in Nagaland, not Manipur. Nagaland became a State on 1 December 1963."
+  },
+  {
+   "id": "2026-W49-Q8",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 8,
+   "q": "The 'High-Level Principles on Counterterrorism' endorsed in Canberra in December 2026 were adopted by which grouping?",
+   "options": [
+    "BRICS",
+    "Colombo Security Conclave",
+    "Quad",
+    "Shanghai Cooperation Organisation"
+   ],
+   "answer": 2,
+   "answerSource": "ai",
+   "subject": "International Relations",
+   "topic": "Quad",
+   "source": "Current affairs",
+   "type": "single-correct",
+   "explanation": "The fourth Quad Counterterrorism Working Group (India, US, Japan, Australia) met in Canberra and endorsed the principles. They are built on prevention and mitigation, detection and response, and resilience."
+  },
+  {
+   "id": "2026-W49-Q9",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 9,
+   "q": "UN Security Council Resolution 1540, recently in news in the context of an India–Malaysia peer review, primarily deals with:",
+   "options": [
+    "Sanctions against ISIL and Al-Qaida",
+    "Preventing non-State actors from acquiring weapons of mass destruction and their delivery systems",
+    "Protection of civilians in armed conflict",
+    "Women, peace and security"
+   ],
+   "answer": 1,
+   "answerSource": "ai",
+   "subject": "International Relations",
+   "topic": "Non-proliferation",
+   "source": "Current affairs",
+   "type": "single-correct",
+   "explanation": "UNSCR 1540 (2004), adopted under Chapter VII, requires all States to adopt and enforce controls that stop non-State actors from getting nuclear, chemical or biological weapons and their means of delivery. India and Malaysia held their first peer review on export controls with UNODA."
+  },
+  {
+   "id": "2026-W49-Q10",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 10,
+   "q": "India is a member of which of the following export control regimes?\n1. Missile Technology Control Regime\n2. Wassenaar Arrangement\n3. Australia Group\n4. Nuclear Suppliers Group\nSelect the correct answer using the code given below:",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3 only",
+    "2, 3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": 1,
+   "answerSource": "ai",
+   "subject": "International Relations",
+   "topic": "Non-proliferation",
+   "source": "Current affairs",
+   "type": "statement",
+   "explanation": "India joined the MTCR (2016), the Wassenaar Arrangement (2017) and the Australia Group (2018). It is not a member of the NSG."
+  },
+  {
+   "id": "2026-W49-Q11",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 11,
+   "q": "Navy Day, observed in India on 4 December, commemorates:",
+   "options": [
+    "Commissioning of INS Vikrant",
+    "Operation Trident during the 1971 war",
+    "Operation Cactus in Maldives",
+    "Liberation of Goa"
+   ],
+   "answer": 1,
+   "answerSource": "ai",
+   "subject": "Internal Security",
+   "topic": "Defence",
+   "source": "Current affairs",
+   "type": "single-correct",
+   "explanation": "Navy Day marks Operation Trident (4 December 1971), the Indian Navy's missile-boat attack on Karachi harbour. The 2026 theme was 'Surakshit Sagar, Samridh Bharat'."
+  },
+  {
+   "id": "2026-W49-Q12",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 12,
+   "q": "With reference to the Adi Karmayogi Abhiyan, consider the following statements:\n1. It is implemented by the Ministry of Tribal Affairs.\n2. Phase II aims to set up Adi Sewa Kendras in villages covered under DA-JGUA and PM-JANMAN.\n3. Each village is to have at least two Adi Karmayogi Volunteers.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": 2,
+   "answerSource": "ai",
+   "subject": "Social Justice",
+   "topic": "Tribal welfare",
+   "source": "Current affairs",
+   "type": "how-many",
+   "explanation": "All three are correct. Phase II targets 76,963 villages under DA-JGUA and PM-JANMAN, with an Adi Sewa Kendra and at least two volunteers in each."
+  },
+  {
+   "id": "2026-W49-Q13",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 13,
+   "q": "The '95-95-95' targets, in news on World AIDS Day 2026, refer to:",
+   "options": [
+    "Reduction in new infections, deaths and stigma by 95% each by 2030",
+    "Percent of PLHIV who know their status, of those diagnosed who are on treatment, and of those on treatment who are virally suppressed",
+    "Coverage of condoms, PrEP and needle exchange",
+    "Coverage of testing among pregnant women, children and key populations"
+   ],
+   "answer": 1,
+   "answerSource": "ai",
+   "subject": "Social Justice",
+   "topic": "Health",
+   "source": "Current affairs",
+   "type": "single-correct",
+   "explanation": "UNAIDS 95-95-95 means 95% of people living with HIV know their status, 95% of those diagnosed receive antiretroviral therapy, and 95% of those treated achieve viral suppression. Ten States and 250 districts were recognised for meeting the targets."
+  },
+  {
+   "id": "2026-W49-Q14",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 14,
+   "q": "Consider the following statements regarding the Rights of Persons with Disabilities Act, 2016:\n1. It recognises 21 types of disabilities.\n2. It replaced the Persons with Disabilities Act, 1995.\n3. It was enacted to give effect to the UN Convention on the Rights of Persons with Disabilities.\nWhich of the statements given above are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 3,
+   "answerSource": "ai",
+   "subject": "Social Justice",
+   "topic": "Disability rights",
+   "source": "Current affairs",
+   "type": "statement",
+   "explanation": "All are correct. The RPwD Act, 2016 replaced the 1995 Act, expanded the recognised disabilities from 7 to 21, and implements India's obligations under the UNCRPD. The National Awards were presented on 3 December 2026."
+  },
+  {
+   "id": "2026-W49-Q15",
+   "year": 2026,
+   "stage": "prelims",
+   "paper": "CA",
+   "number": 15,
+   "q": "Consider the following statements:\n1. CyberEx-2026 is being conducted under Headquarters Integrated Defence Staff.\n2. The National Land Monetisation Corporation monetises surplus land and building assets of CPSEs.\n3. CGA data showed the Centre's fiscal deficit at the end of October 2026 exceeded its full-year Budget Estimate.\nWhich of the statements given above are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 0,
+   "answerSource": "ai",
+   "subject": "Economy & Agriculture",
+   "topic": "Mixed current affairs",
+   "source": "Current affairs",
+   "type": "statement",
+   "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: the April–October deficit was ₹9.54 lakh crore, 56.3% of the Budget Estimate, not above it."
+  }
+ ],
+ "mains": [
+  {
+   "id": "2026-W49-M1",
+   "year": 2026,
+   "stage": "mains",
+   "paper": "GS2",
+   "number": 1,
+   "marks": 10,
+   "words": 150,
+   "q": "The Constitution (132nd Amendment) Bill, 2026 links the operationalisation of women's reservation to a fresh delimitation with a uniform increase in seats. Critically examine whether this approach reconciles the principle of 'one person, one vote' with the concerns of federal balance.",
+   "answerSource": "ai",
+   "subject": "Polity",
+   "topic": "Delimitation and women's reservation",
+   "source": "Current affairs",
+   "type": "critically-examine",
+   "outline": "Intro: The 106th Amendment (2023) promised one-third reservation for women after the next census and delimitation. The 132nd Amendment Bill, passed in December 2026 (LS 363–166, RS 177–65), raises the Lok Sabha cap to 850, increases every State's seats uniformly by 50%, and freezes shares until 2051.\nBody: Arguments for: women's reservation can start without waiting for the 2027 Census; States that controlled population (the South) do not lose relative share; a larger House reduces constituency sizes. Arguments against: freezing shares until 2051 keeps per-seat population unequal between States, which dilutes one person, one vote; the 2011 Census data is old; tying two separate reforms together; concerns about the Delimitation Commission's independence and possible gerrymandering; the need for State ratification under Article 368(2); a bigger House raises questions about the quality of deliberation. Alternatives: a stronger Rajya Sabha role for States, Finance Commission criteria that reward population control.\nConclusion: The Bill is a pragmatic political compromise that puts federal trust ahead of strict arithmetic equality. Its legitimacy will depend on a transparent, independent delimitation process and a clear schedule for the women's quota."
+  },
+  {
+   "id": "2026-W49-M2",
+   "year": 2026,
+   "stage": "mains",
+   "paper": "GS3",
+   "number": 2,
+   "marks": 10,
+   "words": 150,
+   "q": "In December 2026 the RBI raised the repo rate by 50 basis points even as GDP growth was reported at 7.9%. Discuss the rationale and the limitations of monetary tightening when inflation is driven largely by supply-side factors.",
+   "answerSource": "ai",
+   "subject": "Economy & Agriculture",
+   "topic": "Monetary policy and inflation",
+   "source": "Current affairs",
+   "type": "discuss",
+   "outline": "Intro: On 4 December 2026 the MPC raised the repo rate to 6% (75 bps in total this cycle) after CPI inflation reached 6.1% in October, above the 4% ±2% band, while Q2 growth was 7.9%.\nBody: Rationale: keep inflation expectations anchored, protect the credibility of inflation targeting, strong growth leaves room to tighten, support the rupee and stop second-round effects from oil and El Niño shocks. Limitations: interest rates cannot fix supply shocks in food and fuel; transmission lags; costlier credit for MSMEs and capital expenditure; higher government borrowing costs at a time when the fiscal deficit is already 56.3% of the Budget Estimate by October. Complementary steps: supply-side measures (buffer stock releases, import duties, fuel taxes), agricultural productivity and climate-resilient farming, coordination between fiscal and monetary policy.\nConclusion: Tightening buys credibility but cannot replace supply-side management. A coordinated, data-dependent approach can bring inflation down while keeping growth going."
+  }
+ ]
+}
